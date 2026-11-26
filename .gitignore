@@ -1,0 +1,10 @@
+# Official papers, guides and reports are downloaded locally and never committed.
+# Their publishers' terms do not allow redistribution.
+official-files/
+*.pdf
+download-log.csv
+
+# Editor and operating system clutter
+.vscode/
+.DS_Store
+Thumbs.db

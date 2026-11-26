@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ESAT Physics: research summary</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+<style>
+  :root { --ink:#1c2430; --muted:#5b6675; --line:#d9dee6; --bg:#f6f7f9; --card:#ffffff; --accent:#1f5f8b; --warn:#8a5a00; --warnbg:#fff6e0; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 "Segoe UI", system-ui, sans-serif; }
+  .wrap { display:grid; grid-template-columns:240px minmax(0,1fr); gap:32px; max-width:1180px; margin:0 auto; padding:32px 24px 80px; }
+  nav { position:sticky; top:24px; align-self:start; font-size:14px; }
+  nav a { display:block; padding:5px 0; color:var(--muted); text-decoration:none; }
+  nav a:hover { color:var(--accent); }
+  h1 { font-size:30px; line-height:1.25; margin:0 0 6px; }
+  h2 { font-size:21px; margin:44px 0 10px; padding-top:14px; border-top:1px solid var(--line); }
+  h3 { font-size:17px; margin:24px 0 6px; }
+  p { margin:10px 0; max-width:74ch; }
+  ul, ol { max-width:74ch; padding-left:22px; }
+  li { margin:5px 0; }
+  a { color:var(--accent); }
+  .meta { color:var(--muted); font-size:14px; }
+  table { border-collapse:collapse; width:100%; background:var(--card); margin:14px 0; font-size:15px; }
+  th, td { border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; }
+  th { background:#eef1f5; font-weight:600; }
+  .note { background:var(--warnbg); border-left:4px solid var(--warn); padding:12px 16px; margin:16px 0; max-width:78ch; }
+  .card { background:var(--card); border:1px solid var(--line); padding:14px 18px; margin:14px 0; max-width:78ch; }
+  .num { font-variant-numeric:tabular-nums; white-space:nowrap; }
+  @media (max-width:860px) { .wrap { grid-template-columns:1fr; } nav { position:static; } }
+  @media print { nav { display:none; } .wrap { display:block; } body { background:#fff; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <a href="#status">Where the files are</a>
+  <a href="#findings">Main findings</a>
+  <a href="#format">Test format</a>
+  <a href="#spec">Physics specification</a>
+  <a href="#scores">How scores work</a>
+  <a href="#courses">Who sits Physics</a>
+  <a href="#official">Official materials</a>
+  <a href="#archive">ENGAA and NSAA papers</a>
+  <a href="#pat">Oxford PAT papers</a>
+  <a href="#frequency">What comes up</a>
+  <a href="#others">Other free resources</a>
+  <a href="#copyright">Copyright</a>
+  <a href="#build">Implications for the build</a>
+  <a href="#gaps">Not yet checked</a>
+  <a href="#questions">Decisions needed</a>
+</nav>
+<main>
+<h1>ESAT Physics: research summary</h1>
+<p class="meta">Research notes for Joshua Stafford-Haworth (JSHPhysics / @educatorJSH). Sources read on 26 November 2026. Each claim links to the page it came from.</p>
+
+<h2 id="status">Where the files are</h2>
+<div class="note">
+<p>The official PDFs are not stored in this repository, because the publishers' terms do not allow redistribution. Every file is linked directly from this page.</p>
+<p><code>scripts/Get-ESAT-Files.ps1</code> fetches the whole set into a local <code>official-files</code> folder, which git ignores. That script has not been run yet. Treat it as untested until it has produced a clean <code>download-log.csv</code>.</p>
+</div>
+
+<h2 id="findings">Main findings</h2>
+<ol>
+  <li>The Physics module is 27 multiple-choice questions in 40 minutes with no calculator, which is about 89 seconds a question. Its content is GCSE-level physics (sections P1 to P7) plus the Mathematics 1 content. A-level topics such as circular motion, fields and capacitors are outside it.</li>
+  <li>No live ESAT paper has been published. The official practice for Physics is one specimen test with explained answers and one sample test, both inside the Pearson VUE test player, plus a Physics guide of more than 275 pages with worked examples and exercises.</li>
+  <li>UAT-UK hosts 16 predecessor papers (ENGAA and NSAA Section 1, 2016 to 2023) with answer keys only. One commercial analysis counted 282 in-specification physics questions across them. None has official worked solutions.</li>
+  <li>The claim that there is nothing to practise from is out of date. At least six free third-party question banks or paper sets now exist. Their quality has not been checked, and several keep worked solutions or tracking behind an account.</li>
+  <li>UAT-UK's terms allow personal use only, forbid modifying downloads, and forbid direct or indirect commercial use without written permission. A public site, more so one that may carry adverts, should link to the official papers and use original questions.</li>
+  <li>UAT-UK publishes no raw-to-scaled conversion, and the scale is reset each October. A practice tool can report raw marks, timing and topic accuracy honestly. A predicted 1.0 to 9.0 score would be invented.</li>
+</ol>
+
+<h2 id="format">Test format</h2>
+<table>
+  <tr><th>Feature</th><th>Detail</th><th>Source</th></tr>
+  <tr><td>Modules</td><td>Five: Mathematics 1 (compulsory), Mathematics 2, Physics, Chemistry, Biology. Most candidates sit three.</td><td rowspan="6"><a href="https://esat-tmua.ac.uk/about-the-tests/esat-test/">UAT-UK ESAT page</a></td></tr>
+  <tr><td>Per module</td><td>27 multiple-choice questions, 40 minutes, timed separately. Unused time does not carry over.</td></tr>
+  <tr><td>Calculator</td><td>Not permitted. No dictionaries.</td></tr>
+  <tr><td>Marking</td><td>One mark per correct answer. No penalty for wrong answers.</td></tr>
+  <tr><td>Sittings for 2027 entry</td><td>12 to 16 October 2026 and 4 to 8 January 2027. Cambridge and Oxford applicants must use October, with narrow exceptions.</td></tr>
+  <tr><td>Fee</td><td>£78 in the UK and Ireland, £133 elsewhere. Bursaries exist for eligible UK candidates.</td></tr>
+  <tr><td>Delivery</td><td>On screen at a Pearson VUE test centre.</td><td><a href="https://www.pearsonvue.com/us/en/uatuk.html">Pearson VUE</a></td></tr>
+</table>
+<p>The <a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/05/03165424/ESAT_Content_Specification.pdf">content specification</a> says some questions apply knowledge directly and others ask for creative thinking in less familiar contexts. In the predecessor papers, physics questions carry between five and eight answer options (A to E up to A to H). The formats seen in the NSAA 2022 Physics part were no-calculator calculations, graph reading, ratio reasoning, comparison tables, and numbered statements with combination answers.</p>
+
+<h2 id="spec">Physics specification</h2>
+<p>The Physics module assumes all of sections P1 to P7 and all of Mathematics 1 (units, number, ratio and proportion, algebra, geometry, statistics, probability). The outline below is a paraphrase. Work from the <a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/05/03165424/ESAT_Content_Specification.pdf">specification itself</a> when tagging questions.</p>
+<table>
+  <tr><th>Section</th><th>Subsections</th></tr>
+  <tr><td>P1 Electricity</td><td>P1.1 Electrostatics. P1.2 Electric circuits (symbols, a.c. and d.c., current, resistance, V-I graphs, thermistors, LDRs, diodes, series and parallel rules, power and energy).</td></tr>
+  <tr><td>P2 Magnetism</td><td>P2.1 Properties of magnets. P2.2 Field due to a current. P2.3 Motor effect. P2.4 Electromagnetic induction. P2.5 Transformers.</td></tr>
+  <tr><td>P3 Mechanics</td><td>P3.1 Kinematics. P3.2 Forces. P3.3 Force and extension. P3.4 Newton's laws. P3.5 Mass and weight. P3.6 Momentum. P3.7 Energy.</td></tr>
+  <tr><td>P4 Thermal physics</td><td>P4.1 Conduction. P4.2 Convection. P4.3 Thermal radiation. P4.4 Heat capacity.</td></tr>
+  <tr><td>P5 Matter</td><td>P5.1 States of matter. P5.2 Ideal gases. P5.3 State changes. P5.4 Density. P5.5 Pressure.</td></tr>
+  <tr><td>P6 Waves</td><td>P6.1 Wave properties. P6.2 Wave behaviour, including the Doppler effect. P6.3 Optics. P6.4 Sound. P6.5 Electromagnetic spectrum.</td></tr>
+  <tr><td>P7 Radioactivity</td><td>P7.1 Atomic structure. P7.2 Radioactive decay. P7.3 Ionising radiation. P7.4 Half-life.</td></tr>
+</table>
+<p>Conventions that affect question writing: gravitational field strength is taken as \(g = 10\ \text{N kg}^{-1}\), momentum is conserved in one dimension only, and resultant forces are one-dimensional. Relationships candidates must know include \(I = Q/t\), \(R = V/I\), \(P = IV = I^2R\), \(E = VIt\), \(F = BIL\) and \(V_p/V_s = n_p/n_s\).</p>
+<p>The <a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/06/30103558/ESAT_Guide_Physics.pdf">ESAT Guide: Physics</a> (UAT-UK, June 2026) follows the specification section by section, with the specification statements, worked examples and exercises in separate boxes and answers at the end of each section. Its contents list runs past page 275. Only the first quarter of the text was read for this summary, so the subsection detail for P3 to P7 above comes from the specification.</p>
+
+<h2 id="scores">How scores work</h2>
+<p>Each module gets its own score from 1.0 to 9.0 to one decimal place. There is no total and no pass mark. UAT-UK fits a Rasch model to the responses, equates the different test forms, and maps ability onto the reported scale so that the October median is 4.5 and the October 90th percentile is 7.0 (<a href="https://esat-tmua.ac.uk/test-results/">UAT-UK test scores page</a>).</p>
+<p>For Physics in 2025-26 the published scaling was</p>
+\[ \text{score} = 3.9173 + 1.6870\,\theta \]
+<p>where \(\theta\) is the Rasch ability estimate. The same constants were used for both sittings. No table converting raw marks out of 27 into scaled scores is published (<a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/08/07161800/UAT-UK-ESAT-Technical-Report-2025-26.pdf">ESAT Technical Report 2025-26</a>).</p>
+<table>
+  <tr><th>Physics, 2025-26</th><th>Candidates</th><th>Mean</th><th>25th</th><th>Median</th><th>75th</th><th>90th</th></tr>
+  <tr><td>October 2025</td><td class="num">7,717</td><td class="num">4.58</td><td class="num">3.4</td><td class="num">4.5</td><td class="num">5.6</td><td class="num">7.0</td></tr>
+  <tr><td>January 2026</td><td class="num">3,573</td><td class="num">3.55</td><td class="num">2.5</td><td class="num">3.4</td><td class="num">4.6</td><td class="num">5.5</td></tr>
+  <tr><td>Both sittings</td><td class="num">11,290</td><td class="num">4.25</td><td class="num">3.0</td><td class="num">4.1</td><td class="num">5.3</td><td class="num">6.5</td></tr>
+</table>
+<p>Other points from the same report that bear on the design of practice material:</p>
+<ul>
+  <li>The median time used was 39 minutes 59 seconds. Seven per cent of candidates left questions unreached, and 20 per cent had questions that were unreached or answered in five seconds or less. The report calls Physics borderline speeded.</li>
+  <li>Reliability (Cronbach's alpha on raw scores) was 0.71 to 0.79 in October, with a standard error of about two raw marks. A difference of one or two marks between practice tests is noise.</li>
+  <li>Seven per cent of Physics items were answered correctly by fewer than 20 per cent of candidates, and three per cent by more than 90 per cent.</li>
+  <li>All 2025-26 items were new and had not been pretested.</li>
+  <li>UK residents averaged 4.00. Among UK school types, independent schools averaged 4.47 and grammar schools 4.28.</li>
+</ul>
+<p>Secondary sources report Cambridge averages for the 2025 application year of 4.77 in Physics for all applicants and 6.24 for offer holders (<a href="https://www.prosyllabus.com/hub/esat-good-score-cambridge-imperial-oxford-data">ProSyllabus</a>). That figure was not traced back to a Cambridge publication. Imperial publishes its own <a href="https://www.imperial.ac.uk/study/apply/undergraduate/process/admissions-tests/understanding-your-esat-and-tmua-scores/">score dashboard</a>.</p>
+
+<h2 id="courses">Who sits Physics</h2>
+<p>From the <a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/04/01172717/Course_List_2027_Entry_Final.pdf">UAT-UK course list for 2027 entry</a>:</p>
+<table>
+  <tr><th>University</th><th>Physics compulsory (with Mathematics 1 and 2)</th><th>Physics optional</th></tr>
+  <tr><td>Cambridge</td><td>Engineering</td><td>Natural Sciences, Chemical Engineering and Biotechnology, Veterinary Medicine</td></tr>
+  <tr><td>Oxford</td><td>Physics, Physics and Philosophy, Engineering Science and the named engineering courses, including Foundation Year routes</td><td>Biomedical Sciences</td></tr>
+  <tr><td>Imperial</td><td>Physics (all variants), Aeronautical, Civil, Mechanical, Electrical and Electronic, Electronic and Information Engineering</td><td>None listed</td></tr>
+  <tr><td>UCL</td><td>None listed</td><td>Electronic and Electrical Engineering (BEng and MEng)</td></tr>
+</table>
+<p>Almost every student who sits Physics also sits Mathematics 1 and Mathematics 2. A Physics-only resource covers one third of their test.</p>
+
+<h2 id="official">Official materials</h2>
+<table>
+  <tr><th>Item</th><th>What it is</th><th>Status</th></tr>
+  <tr><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/05/03165424/ESAT_Content_Specification.pdf">ESAT content specification</a></td><td>All five modules. Current version is for October 2026 and January 2027.</td><td>Opened and read</td></tr>
+  <tr><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/06/30103558/ESAT_Guide_Physics.pdf">ESAT Guide: Physics</a></td><td>Teaching text with worked examples and exercises, June 2026.</td><td>Opened, first quarter read</td></tr>
+  <tr><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/06/30103534/ESAT_Guide_Mathematics_1.pdf">ESAT Guide: Mathematics 1</a></td><td>Assumed knowledge for Physics.</td><td>Link from UAT-UK page, not opened</td></tr>
+  <tr><td><a href="https://www.pearsonvue.com/us/en/redirects/uatuk/esat-physics.html">ESAT Physics specimen test</a></td><td>In the Pearson test player. Every question has an explained answer.</td><td>Could not be read by this tool</td></tr>
+  <tr><td><a href="https://www.pearsonvue.com/us/en/redirects/uatuk/esat-physics2.html">ESAT Physics sample test</a></td><td>In the Pearson test player. Shows which answers were correct at the end.</td><td>Could not be read by this tool</td></tr>
+  <tr><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/08/07161800/UAT-UK-ESAT-Technical-Report-2025-26.pdf">ESAT Technical Report 2025-26</a></td><td>Score distributions, reliability, timing, item statistics.</td><td>Opened and read</td></tr>
+  <tr><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2025/09/24125922/UAT-UK-ESAT-Technical-Report-2024-25-Final.pdf">ESAT Technical Report 2024-25</a></td><td>First year of the test.</td><td>Link from UAT-UK page, not opened</td></tr>
+  <tr><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/08/07161742/Annual-Report-2025-26-Candidate-Data.pdf">Annual Report 2025-26: candidate data</a></td><td>Who sat the tests.</td><td>Link from UAT-UK page, not opened</td></tr>
+  <tr><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/11/16145314/ESAT-Explanation-of-Results-October-2026.pdf">Explanation of Results, October 2026</a></td><td>What candidates are told about their scores.</td><td>Link from UAT-UK page, not opened</td></tr>
+  <tr><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/04/01172717/Course_List_2027_Entry_Final.pdf">Course list, 2027 entry</a></td><td>Required modules by course.</td><td>Opened and read</td></tr>
+</table>
+<p>UAT-UK's own <a href="https://esat-tmua.ac.uk/prepare/">advice to candidates</a> is to use only its free materials, to sit practice tests under timed conditions on a desktop, and to be wary of paid coaching, which it does not endorse. It also tells candidates not to share test content during or after the cycle. A site that collected remembered questions from students would work against that instruction.</p>
+
+<h2 id="archive">ENGAA and NSAA papers</h2>
+<p>UAT-UK hosts the <a href="https://esat-tmua.ac.uk/esat-preparation-materials/">Section 1 papers from 2016 to 2023</a> for both tests, each with an answer key. Questions that fall outside the ESAT specification are marked with a cross through the question number.</p>
+<ul>
+  <li>NSAA Section 1 has a separate Physics part (Part B). In the 2022 paper it is questions 21 to 40, twenty questions. Earlier years used a different layout, including a Part E that is outside ESAT scope.</li>
+  <li>ENGAA Section 1 Part A mixes mathematics and physics. In the 2017 paper Part A is questions 1 to 28 and the physics questions appear to be the even numbers. Part B is the advanced material, and the note explaining the crossed-out questions sits there. The 2017 paper has 54 questions in 80 minutes. The 2020 paper has 20 in each part.</li>
+  <li>The paper format changed between years, so each of the 16 papers needs its physics questions identified individually. Only two papers were opened for this summary.</li>
+  <li>Copyright lines read © UCLES for 2017 and © Cambridge University Press &amp; Assessment for 2022.</li>
+</ul>
+<p>The addresses below are as listed on the UAT-UK archive page. The NSAA 2022 and ENGAA 2017 question papers were opened. The other 30 links were not.</p>
+<table>
+  <tr><th>Paper</th><th>Questions</th><th>Answers</th></tr>
+<tr><td>ENGAA 2016 Section 1</td><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/05/07112055/ENGAA_2016_S1_QuestionPaper.pdf">Question paper</a></td><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/05/07112109/ENGAA_2016_S1_AnswerKey.pdf">Answer key</a></td></tr>
+<tr><td>ENGAA 2017 Section 1</td><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/05/07112231/ENGAA_2017_S1_QuestionPaper.pdf">Question paper</a></td><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/05/07112228/ENGAA_2017_S1_AnswerKey.pdf">Answer key</a></td></tr>
+<tr><td>ENGAA 2018 Section 1</td><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/05/07113017/ENGAA_2018_S1_QuestionPaper.pdf">Question paper</a></td><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/05/07113023/ENGAA_2018_S1_AnswerKey.pdf">Answer key</a></td></tr>
+<tr><td>ENGAA 2019 Section 1</td><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/05/07115511/ENGAA_2019_S1_QuestionPaper.pdf">Question paper</a></td><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/05/07115515/ENGAA_2019_S1_AnswerKey.pdf">Answer key</a></td></tr>
+<tr><td>ENGAA 2020 Section 1</td><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/05/07115613/ENGAA_2020_S1_QuestionPaper.pdf">Question paper</a></td><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/05/07115614/ENGAA_2020_S1_AnswerKey.pdf">Answer key</a></td></tr>
+<tr><td>ENGAA 2021 Section 1</td><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/05/07115611/ENGAA_2021_S1_QuestionPaper.pdf">Question paper</a></td><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/05/07115613/ENGAA_2021_S1_AnswerKey.pdf">Answer key</a></td></tr>
+<tr><td>ENGAA 2022 Section 1</td><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/05/07115611/ENGAA_2022_S1_QuestionPaper.pdf">Question paper</a></td><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/05/07115612/ENGAA_2022_S1_AnswerKey.pdf">Answer key</a></td></tr>
+<tr><td>ENGAA 2023 Section 1</td><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/05/07115605/ENGAA_2023_S1_QuestionPaper.pdf">Question paper</a></td><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/05/07115610/ENGAA_2023_S1_AnswerKey.pdf">Answer key</a></td></tr>
+<tr><td>NSAA 2016 Section 1</td><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/05/07120539/NSAA_2016_S1_QuestionPaper.pdf">Question paper</a></td><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/05/07120540/NSAA_2016_S1_AnswerKey.pdf">Answer key</a></td></tr>
+<tr><td>NSAA 2017 Section 1</td><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/05/07120538/NSAA_2017_S1_QuestionPaper.pdf">Question paper</a></td><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/05/07120538/NSAA_2017_S1_AnswerKey.pdf">Answer key</a></td></tr>
+<tr><td>NSAA 2018 Section 1</td><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/05/07120537/NSAA_2018_S1_QuestionPaper.pdf">Question paper</a></td><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/05/07120537/NSAA_2018_S1_AnswerKey.pdf">Answer key</a></td></tr>
+<tr><td>NSAA 2019 Section 1</td><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/05/07120534/NSAA_2019_S1_QuestionPaper.pdf">Question paper</a></td><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/05/07120535/NSAA_2019_S1_AnswerKey.pdf">Answer key</a></td></tr>
+<tr><td>NSAA 2020 Section 1</td><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/05/07120533/NSAA_2020_S1_QuestionPaper.pdf">Question paper</a></td><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/05/07120535/NSAA_2020_S1_AnswerKey.pdf">Answer key</a></td></tr>
+<tr><td>NSAA 2021 Section 1</td><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/05/07120532/NSAA_2021_S1_QuestionPaper.pdf">Question paper</a></td><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/05/07120532/NSAA_2021_S1_AnswerKey.pdf">Answer key</a></td></tr>
+<tr><td>NSAA 2022 Section 1</td><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/05/07120525/NSAA_2022_S1_QuestionPaper.pdf">Question paper</a></td><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/05/07120531/NSAA_2022_S1_AnswerKey.pdf">Answer key</a></td></tr>
+<tr><td>NSAA 2023 Section 1</td><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/05/07120523/NSAA_2023_S1_QuestionPaper.pdf">Question paper</a></td><td><a href="https://uat-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/05/07120531/NSAA_2023_S1_AnswerKey.pdf">Answer key</a></td></tr>
+</table>
+<p>Free worked solutions written by third parties exist for some of these: <a href="https://www.physicsandmathstutor.com/?p=23448">Physics &amp; Maths Tutor</a> lists ENGAA solutions for 2016 to 2020 and the specimen, and <a href="https://fabulousformulas.home.blog/engaa-worked-solutions/">Fabulous Formulas</a> publishes ENGAA worked solutions. Neither page was opened in this session.</p>
+
+<h2 id="pat">Oxford PAT papers</h2>
+<p>Oxford Physics keeps its <a href="https://www.physics.ox.ac.uk/study/undergraduates/how-apply/physics-aptitude-test-pat/pat-past-papers">PAT papers from 2006 to 2023</a> online and now describes them as interview preparation. The 2024 paper was not released. They are a weaker match for ESAT Physics than the NSAA papers: the PAT syllabus went beyond GCSE content, the papers used written-answer questions until 2023, and calculators were allowed from 2018. Multiple-choice questions were dropped in 2015 and returned in 2017.</p>
+<p>Papers by year (addresses follow the pattern on the Oxford page and were not opened individually): <a href="https://www.physics.ox.ac.uk/system/files/file_attachments/PAT-2023.pdf">2023</a>, <a href="https://www.physics.ox.ac.uk/system/files/file_attachments/PAT-2022.pdf">2022</a>, <a href="https://www.physics.ox.ac.uk/system/files/file_attachments/PAT-2021.pdf">2021</a>, <a href="https://www.physics.ox.ac.uk/system/files/file_attachments/pat-2020.pdf">2020</a>, <a href="https://www.physics.ox.ac.uk/system/files/file_attachments/pat-2019.pdf">2019</a>, <a href="https://www.physics.ox.ac.uk/system/files/file_attachments/pat-2018.pdf">2018</a>, <a href="https://www.physics.ox.ac.uk/system/files/file_attachments/pat-2017.pdf">2017</a>, <a href="https://www.physics.ox.ac.uk/system/files/file_attachments/pat-2016.pdf">2016</a>, <a href="https://www.physics.ox.ac.uk/system/files/file_attachments/pat-2015.pdf">2015</a>, <a href="https://www.physics.ox.ac.uk/system/files/file_attachments/pat-2014.pdf">2014</a>, <a href="https://www.physics.ox.ac.uk/system/files/file_attachments/pat-2013.pdf">2013</a>, <a href="https://www.physics.ox.ac.uk/system/files/file_attachments/pat-2012.pdf">2012</a>, <a href="https://www.physics.ox.ac.uk/system/files/file_attachments/pat-2011.pdf">2011</a>, <a href="https://www.physics.ox.ac.uk/system/files/file_attachments/pat-2010.pdf">2010</a>, <a href="https://www.physics.ox.ac.uk/system/files/file_attachments/pat-2009.pdf">2009</a>, <a href="https://www.physics.ox.ac.uk/system/files/file_attachments/pat-2008.pdf">2008</a>, <a href="https://www.physics.ox.ac.uk/system/files/file_attachments/pat-2007.pdf">2007</a>, <a href="https://www.physics.ox.ac.uk/system/files/file_attachments/pat-2006.pdf">2006</a>.</p>
+<p>Sample solutions on the same page: <a href="https://www.physics.ox.ac.uk/system/files/file_attachments/pat-2019-samplesolutions_0.pdf">2019</a> (unofficial, from the access team) and <a href="https://www.physics.ox.ac.uk/system/files/file_attachments/pat-2010-samplesolutions1.pdf">2010</a>.</p>
+
+<h2 id="frequency">What comes up</h2>
+<p>A tutoring company, Oxbridge Mentors, tagged the <a href="https://www.oxbridgementors.co.uk/admissions-tests/what-comes-up/esat-physics/">282 in-specification physics questions</a> from the ENGAA and NSAA Section 1 papers. It sells preparation, and its tagging was done with an LLM, so use the table as a starting hypothesis and check it against your own tagging.</p>
+<table>
+  <tr><th>Topic</th><th>Questions</th><th>Share</th></tr>
+  <tr><td>Electricity and circuits</td><td class="num">42</td><td class="num">14.9%</td></tr>
+  <tr><td>Waves</td><td class="num">40</td><td class="num">14.2%</td></tr>
+  <tr><td>Energy, work and power</td><td class="num">38</td><td class="num">13.5%</td></tr>
+  <tr><td>Nuclear and radioactivity</td><td class="num">27</td><td class="num">9.6%</td></tr>
+  <tr><td>Forces and dynamics</td><td class="num">24</td><td class="num">8.5%</td></tr>
+  <tr><td>Materials, density, pressure and springs</td><td class="num">23</td><td class="num">8.2%</td></tr>
+  <tr><td>Thermal physics</td><td class="num">23</td><td class="num">8.2%</td></tr>
+  <tr><td>Momentum</td><td class="num">22</td><td class="num">7.8%</td></tr>
+  <tr><td>Kinematics</td><td class="num">19</td><td class="num">6.7%</td></tr>
+  <tr><td>Electromagnetism</td><td class="num">15</td><td class="num">5.3%</td></tr>
+  <tr><td>Gases and matter</td><td class="num">9</td><td class="num">3.2%</td></tr>
+</table>
+<p>In the 193 questions they tagged by formula, \(V = IR\) was needed in 14.5 per cent, Newton's second law in 9.8 per cent, and \(F = BIL\) in 2.1 per cent. These are predecessor papers. The balance of the live ESAT is unknown.</p>
+
+<h2 id="others">Other free resources</h2>
+<table>
+  <tr><th>Resource</th><th>What it offers</th><th>Notes</th></tr>
+  <tr><td><a href="https://www.isaacscience.org">Isaac Science</a> (Cambridge)</td><td>Free marked physics and maths questions for Years 7 to 13, with question decks teachers can set.</td><td>Oxford's access course uses it. No ESAT-specific deck was found.</td></tr>
+  <tr><td><a href="https://www.physics.ox.ac.uk/engage/schools/secondary-schools/preparing-pat-course/course-material">Preparing for Oxford Physics</a></td><td>Free webinars, recordings and problem sets, June to December. Resource Pack 1 teaches dimensional analysis, estimation, symbolic working and proportional reasoning.</td><td>Open to all. Aimed at ESAT and interviews.</td></tr>
+  <tr><td><a href="https://i-want-to-study-engineering.org">I Want to Study Engineering</a></td><td>Over 200 maths and physics problems with video solutions.</td><td>Named in the Oxford pack. Harder than ESAT Physics content.</td></tr>
+  <tr><td><a href="https://lucasrey.com/teaching/esat/">Lucas Rey / Mintnib</a></td><td>Four sample papers and 30 topic questions for Physics with worked solutions on web pages. A free account adds tracking.</td><td>Not licensed for schools to print, run with a class or republish.</td></tr>
+  <tr><td><a href="https://esatlab.co.uk/questions/physics">ESAT Lab</a></td><td>403 Physics questions across P1 to P7 and 32 topics, timed sets and a full mock.</td><td>Operator not named. Worked solutions not described.</td></tr>
+  <tr><td><a href="https://esat.fyi/past-papers">esat.fyi</a></td><td>The ENGAA and NSAA papers plus its own mocks, as web pages.</td><td>Worked solutions need an account. Has a pricing page. Shows no permission statement for the papers.</td></tr>
+  <tr><td><a href="https://thephysicsquestionbank.com/esat/waves/">The Physics Question Bank</a></td><td>Sets of ten ESAT-style questions by specification section, with solutions.</td><td>Only the waves page was seen.</td></tr>
+  <tr><td><a href="https://praneelphysics.com/esat/hub">Praneel Physics</a></td><td>Mock tests in a Pearson-style interface. Set A is free.</td><td>Sets B and C are paid. Offers a predicted score band.</td></tr>
+  <tr><td><a href="https://exams.ninja/esat/">Exams.Ninja</a>, UniAdmissions, Oxbridge Mentors, Thriving Scholars</td><td>Commercial question banks of 1,000 or more questions.</td><td>Paid, with free samples.</td></tr>
+</table>
+<p>None of the free banks was tested for accuracy or for how closely its questions match the official style. No resource found in this search builds a prompt from a student's own wrong answers for use with an LLM.</p>
+
+<h2 id="copyright">Copyright</h2>
+<p>This section is a reading of published terms. It is not legal advice.</p>
+<ul>
+  <li>The <a href="https://esat-tmua.ac.uk/website-terms-of-use/">UAT-UK website terms</a> reserve all rights. Material may be viewed, downloaded and printed for personal use only. Downloaded copies may not be modified. Use for direct or indirect commercial purposes needs UAT-UK's written permission. Linking to the site is allowed if it is fair and does not suggest endorsement.</li>
+  <li>The ENGAA and NSAA papers belong to Cambridge (UCLES, now Cambridge University Press &amp; Assessment). The PAT papers carry Oxford Physics copyright and no reuse licence.</li>
+  <li>Students downloading the papers for their own practice is within the terms. Keeping a copy in a department folder for your own students is common practice, but the terms mention only personal use and say nothing about schools.</li>
+  <li>Putting past paper questions into a public web app means copying and cutting them up, which the terms do not allow. Adverts would make the use commercial. The terms name no permissions contact. The annual reports page gives <code>uatdata@esat-tmua.ac.uk</code> for data queries and the site has a general <a href="https://esat-tmua.ac.uk/enquiries/">enquiries form</a>.</li>
+</ul>
+<p>A site built on original questions, tagged to the specification and linking out to the official papers, has none of these problems. Past paper questions can still be referenced by paper and question number so students can log their results on them.</p>
+
+<h2 id="build">Implications for the build</h2>
+<ul>
+  <li>Original questions are the main cost. A bank big enough for several non-repeating 27-question tests, weighted roughly like the frequency table, needs a few hundred items.</li>
+  <li>Question format should allow five to eight options, combination answers for numbered statements, graphs and diagrams, and arithmetic that works without a calculator using \(g = 10\ \text{N kg}^{-1}\).</li>
+  <li>Timing is part of the difficulty. Practice tests of any length can keep the real pace of 89 seconds a question: 9 questions in 13 minutes 20 seconds, 18 in 26 minutes 40 seconds, 27 in 40 minutes. Recording time per question would show the rushed final questions that the technical report describes.</li>
+  <li>Progress tracking can use the specification codes (P1.1 to P7.4) as its backbone, with a second tag for the skill each question tests, such as ratio reasoning or graph reading.</li>
+  <li>Worked solutions that say why each wrong option is wrong would also supply the material for the LLM prompt: the question, the student's choice, the misconception behind that option, and the student's recent record on that specification code.</li>
+  <li>Report raw marks and percentages. A scaled score cannot be derived from them.</li>
+  <li>Students need Mathematics 1 for the Physics module, and most need Mathematics 2 for their application. Decide early whether the data model should allow other modules later.</li>
+</ul>
+
+<h2 id="gaps">Not yet checked</h2>
+<ul>
+  <li>The official Physics specimen and sample tests. They are the only questions written for the ESAT itself, and the specimen's explained answers show the house style for solutions. They need working through by hand in a browser.</li>
+  <li>Pages 70 onward of the Physics guide, the Mathematics 1 guide, the 2024-25 technical report, the candidate data reports and the October 2026 Explanation of Results.</li>
+  <li>Fourteen of the 16 ENGAA and NSAA papers, including which questions carry the out-of-specification cross and how many physics questions each holds.</li>
+  <li>Physics &amp; Maths Tutor's admissions pages, which refused the request.</li>
+  <li>British Physics Olympiad multiple-choice papers and Cambridge's older NSAA specimen papers with explained answers, both possible models for question style.</li>
+  <li>The accuracy of every third-party question bank listed above.</li>
+</ul>
+
+<h2 id="questions">Decisions needed</h2>
+<ol>
+  <li>Original questions only, or ask UAT-UK and Cambridge for permission to reuse past paper questions?</li>
+  <li>Physics alone, or a structure that can take Mathematics 1 and 2 later?</li>
+  <li>Should progress be saved in the browser with no account, or does tracking across devices matter enough to need sign-in and the data protection work that brings for under-18s?</li>
+  <li>Is the first audience your own students, with public release after a trial year?</li>
+</ol>
+</main>
+</div>
+</body>
+</html>
