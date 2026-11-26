@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ESAT Physics: question style catalogue</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]});"></script>
+<style>
+  :root { --ink:#1c2430; --muted:#5b6675; --line:#d9dee6; --bg:#f6f7f9; --card:#ffffff; --accent:#1f5f8b; --warn:#8a5a00; --warnbg:#fff6e0; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 "Segoe UI", system-ui, sans-serif; }
+  .wrap { display:grid; grid-template-columns:240px minmax(0,1fr); gap:32px; max-width:1180px; margin:0 auto; padding:32px 24px 80px; }
+  nav { position:sticky; top:24px; align-self:start; font-size:14px; }
+  nav a { display:block; padding:5px 0; color:var(--muted); text-decoration:none; }
+  nav a:hover { color:var(--accent); }
+  h1 { font-size:30px; line-height:1.25; margin:0 0 6px; }
+  h2 { font-size:21px; margin:44px 0 10px; padding-top:14px; border-top:1px solid var(--line); }
+  h3 { font-size:17px; margin:28px 0 6px; }
+  p { margin:10px 0; max-width:74ch; }
+  p.sub { margin:14px 0 2px; font-weight:600; }
+  ul, ol { max-width:78ch; padding-left:22px; margin:4px 0 10px; }
+  li { margin:4px 0; }
+  a { color:var(--accent); }
+  .meta { color:var(--muted); font-size:14px; font-weight:400; }
+  table { border-collapse:collapse; width:100%; max-width:860px; background:var(--card); margin:14px 0; font-size:15px; }
+  th, td { border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; }
+  th { background:#eef1f5; font-weight:600; }
+  .note { background:var(--warnbg); border-left:4px solid var(--warn); padding:12px 16px; margin:16px 0; max-width:78ch; }
+  .num { font-variant-numeric:tabular-nums; white-space:nowrap; text-align:right; }
+  @media (max-width:860px) { .wrap { grid-template-columns:1fr; } nav { position:static; } }
+  @media print { nav { display:none; } .wrap { display:block; } body { background:#fff; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <a href="#trust">How far to trust this</a>
+  <a href="#papers">The source papers</a>
+  <a href="#balance">Balance of content</a>
+  <a href="#formats">Question formats</a>
+  <a href="#options">Answer options</a>
+  <a href="#arithmetic">Arithmetic</a>
+  <a href="#distractors">Wrong answers</a>
+  <a href="#wording">Wording</a>
+  <a href="#steps">Steps per question</a>
+  <a href="#bycode">Questions by specification code</a>
+  <a href="#rules">Draft house rules</a>
+  <a href="#todo">Still to do</a>
+</nav>
+<main>
+<h1>ESAT Physics: question style catalogue</h1>
+<p class="meta">Research notes by Joshua Stafford-Haworth (JSHPhysics / @educatorJSH). Papers read on 26 November 2026. No question text is reproduced here. Each entry gives a short topic label and a reference to the paper it came from.</p>
+
+<h2 id="trust">How far to trust this</h2>
+<div class="note">
+<p>The 16 papers were read by an automated tool working from the text of each PDF, with one pass per paper and no second check. Topic labels, option counts and formats come from that pass. A sample of rows should be checked against the papers before the figures are relied on.</p>
+<p>The specification codes were assigned afterwards from the topic labels alone. They are provisional, and the sub-codes more so than the section letters.</p>
+<p>UAT-UK marks out-of-specification questions with a cross through the question number. The cross is a drawing, so the text reading could not see it. None of the entries below has been confirmed as in or out of the ESAT specification.</p>
+</div>
+
+<h2 id="papers">The source papers</h2>
+<table>
+  <tr><th>Paper</th><th>Years</th><th>Physics questions</th><th>Whole paper</th></tr>
+  <tr><td>NSAA Section 1, Part B Physics</td><td>2016 to 2019</td><td>Q19 to Q36 (18)</td><td>90 questions, 80 minutes, candidates answer 54</td></tr>
+  <tr><td>NSAA Section 1, Part B Physics</td><td>2020 to 2023</td><td>Q21 to Q40 (20)</td><td>80 questions, 60 minutes, candidates answer 40</td></tr>
+  <tr><td>ENGAA Section 1, Part A Mathematics and Physics</td><td>2016 to 2018</td><td>About half of Q1 to Q28, mostly the even numbers</td><td>54 questions, 80 minutes</td></tr>
+  <tr><td>ENGAA Section 1, Part A Mathematics and Physics</td><td>2019 to 2023</td><td>About half of Q1 to Q20, mostly the even numbers</td><td>40 questions, 60 minutes</td></tr>
+</table>
+<p>The two tests shared questions. Comparing topic labels year by year, almost every ENGAA Part A physics question is the same question as one in that year's NSAA Part B. The ENGAA papers contain 96 Part A physics questions in total, and only 3 of them have no NSAA match.</p>
+<table>
+  <tr><th>ENGAA year</th><th>Part A physics questions</th><th>Questions with no match in that year's NSAA</th></tr>
+<tr><td>2016</td><td class="num">14</td><td>None found</td></tr>
+<tr><td>2017</td><td class="num">15</td><td>Q27 mass of a hollow pipe from density</td></tr>
+<tr><td>2018</td><td class="num">15</td><td>Q13 mass of a scale-model cylinder</td></tr>
+<tr><td>2019</td><td class="num">11</td><td>Q5 percentage change when resistance varies with speed squared</td></tr>
+<tr><td>2020</td><td class="num">10</td><td>None found</td></tr>
+<tr><td>2021</td><td class="num">10</td><td>None found</td></tr>
+<tr><td>2022</td><td class="num">10</td><td>None found</td></tr>
+<tr><td>2023</td><td class="num">11</td><td>None found</td></tr>
+</table>
+<p>That leaves about 155 distinct physics questions across both archives: the 152 in NSAA Part B and 3 more from ENGAA. The figure of 282 quoted in the research summary, from a tutoring company's analysis, must count shared questions more than once or include questions from the advanced parts. The tallies below use the 152 NSAA questions.</p>
+<p>The advanced parts (ENGAA Part B, and NSAA Part E from 2016 to 2019) cover moments, friction on slopes, projectiles, stationary waves, resistivity and the Young modulus. Those topics are outside sections P1 to P7 and were left out.</p>
+
+<h2 id="balance">Balance of content</h2>
+<table>
+  <tr><th>Specification section</th><th>Questions</th><th>Share</th></tr>
+<tr><td>P3 Mechanics</td><td class="num">42</td><td class="num">28%</td></tr>
+<tr><td>P6 Waves</td><td class="num">26</td><td class="num">17%</td></tr>
+<tr><td>P1 Electricity</td><td class="num">23</td><td class="num">15%</td></tr>
+<tr><td>P7 Radioactivity</td><td class="num">21</td><td class="num">14%</td></tr>
+<tr><td>P5 Matter</td><td class="num">17</td><td class="num">11%</td></tr>
+<tr><td>P4 Thermal physics</td><td class="num">13</td><td class="num">9%</td></tr>
+<tr><td>P2 Magnetism</td><td class="num">10</td><td class="num">7%</td></tr>
+</table>
+<p>Sub-codes with no question assigned in this reading: P1.1 Electrostatics; P2.1 Properties of magnets; P2.2 Field due to a current; P5.1 States of matter; P7.3 Ionising radiation. With provisional coding, a zero here means the area is rare in these papers. It does not show that the ESAT leaves it out.</p>
+<p>For a 27-question practice test, the shares above suggest roughly 7 or 8 mechanics questions, 4 or 5 on waves, 4 each on electricity and radioactivity, 3 on matter, 2 or 3 on thermal physics and 2 on magnetism.</p>
+
+<h2 id="formats">Question formats</h2>
+<table>
+  <tr><th>Format</th><th>What the candidate does</th><th>Questions</th><th>Share</th></tr>
+<tr><td>Calculation</td><td>A numerical answer reached in two or three steps.</td><td class="num">73</td><td class="num">48%</td></tr>
+<tr><td>Paired answers in a table</td><td>Each option is a row giving two or three linked answers, so one wrong part rules the row out.</td><td class="num">23</td><td class="num">15%</td></tr>
+<tr><td>Graph or diagram reading</td><td>Values, gradients, areas or shapes are read from a figure, often before a calculation.</td><td class="num">22</td><td class="num">14%</td></tr>
+<tr><td>Numbered statements</td><td>Two or three statements are judged separately and the options list combinations of them.</td><td class="num">10</td><td class="num">7%</td></tr>
+<tr><td>Algebraic</td><td>Quantities are given as symbols and the options are expressions.</td><td class="num">9</td><td class="num">6%</td></tr>
+<tr><td>Ratio or scaling</td><td>One quantity changes by a factor and the answer is the factor by which another changes.</td><td class="num">8</td><td class="num">5%</td></tr>
+<tr><td>Conceptual single choice</td><td>No calculation. One correct description, diagram or nuclide.</td><td class="num">7</td><td class="num">5%</td></tr>
+</table>
+<p>About half the questions are plain calculations. The other half need a question data format that can hold a figure, a table of paired answers, or a set of numbered statements with combination options.</p>
+
+<h2 id="options">Answer options</h2>
+<table>
+  <tr><th>Number of options</th><th>Questions</th><th>Share</th></tr>
+<tr><td>5 (A to E)</td><td class="num">27</td><td class="num">18%</td></tr>
+<tr><td>6 (A to F)</td><td class="num">55</td><td class="num">36%</td></tr>
+<tr><td>7 (A to G)</td><td class="num">14</td><td class="num">9%</td></tr>
+<tr><td>8 (A to H)</td><td class="num">56</td><td class="num">37%</td></tr>
+</table>
+<p>No question in the sample has four options. Eight options usually go with paired answers and numbered statements, where three statements give eight combinations including "none of them". With six to eight options, guessing is worth much less than on a four-option GCSE question.</p>
+
+<h2 id="arithmetic">Arithmetic</h2>
+<p>Every paper was written to be sat without a calculator. The reading found these habits across the papers:</p>
+<ul>
+  <li>Gravitational field strength is \(10\ \text{N kg}^{-1}\) and is stated in brackets in the question each time it is needed.</li>
+  <li>Data are given to two significant figures as tidy decimals: \(5.0\ \Omega\), \(24\ \text{V}\), \(0.80\ \text{m s}^{-2}\), \(320\ \text{m s}^{-1}\).</li>
+  <li>Large and small quantities are given in standard form, and the powers of ten are chosen to cancel.</li>
+  <li>Half-life questions use whole numbers of half-lives, so answers are fractions over 2, 4, 8 or 16.</li>
+  <li>Where a circle or cylinder is involved, answers are left as multiples of \(\pi\), or \(\pi\) is given as \(22/7\).</li>
+  <li>Answers may be left as fractions.</li>
+  <li>Scaling questions avoid arithmetic altogether. A relation such as \(P \propto R^2 T^4\) is given and the candidate tracks factors of 2, 10 or 100.</li>
+  <li>Units are mixed on purpose: minutes with seconds, grams with kilograms, centimetres with metres, kilowatts with watts, milliamps with amps. The conversion is part of the question.</li>
+</ul>
+
+<h2 id="distractors">Wrong answers</h2>
+<p>The wrong options are built from specific slips. The patterns below were inferred from the option lists and were reported for most or all of the papers.</p>
+<table>
+  <tr><th>Slip</th><th>What the wrong option looks like</th></tr>
+  <tr><td>Missed unit conversion</td><td>The right answer multiplied or divided by 60, 100 or 1000.</td></tr>
+  <tr><td>Factor of 2</td><td>Half or double the answer: a forgotten \(\tfrac{1}{2}\) in kinetic or spring energy, a there-and-back distance for an echo, one resistor of a pair.</td></tr>
+  <tr><td>Inverted ratio</td><td>The reciprocal of the answer, such as \(19/20\) beside \(20/19\).</td></tr>
+  <tr><td>Wrong power</td><td>A squared quantity treated as linear, or the reverse.</td></tr>
+  <tr><td>Stopped one step early</td><td>An intermediate value offered as an option: the total energy where the wasted energy was asked for, or the initial kinetic energy where the loss was asked for.</td></tr>
+  <tr><td>Left out a term</td><td>The answer with friction, air resistance, background count or a second energy transfer ignored.</td></tr>
+  <tr><td>Complementary fraction</td><td>80% beside 20%, or the fraction decayed beside the fraction remaining.</td></tr>
+  <tr><td>Confused quantities</td><td>Mass for weight, wave speed for particle speed, distance for displacement.</td></tr>
+  <tr><td>Direction or sign</td><td>Otherwise correct rows that differ only by left and right, or increase and decrease.</td></tr>
+</table>
+<p>This table is what a solution needs to draw on when it explains why each wrong option is wrong, and it gives the tags for a student's error record.</p>
+
+<h2 id="wording">Wording</h2>
+<ul>
+  <li>Stems end in a direct question: "What is the…", "Which one of the following…", "Which of the following statements is/are correct?"</li>
+  <li>Constants and assumptions sit in brackets at the end of the stem: the value of the gravitational field strength, the speed of light, "assume that air resistance is negligible", "assume the gas is ideal".</li>
+  <li>Idealisations are named: frictionless, inextensible, negligible mass, no heat lost to the surroundings, negligible internal resistance.</li>
+  <li>Figures carry the label "[diagram not to scale]", so values must come from the numbers given.</li>
+  <li>Units are written with negative indices, \(\text{m s}^{-1}\) and \(\text{N kg}^{-1}\), not with a solidus.</li>
+  <li>Numbered-statement questions can include "none of them" among the options.</li>
+  <li>Contexts are concrete and often unfamiliar: seismic waves reaching detectors, ultrasound finding a crack in a rod, a soldering iron tip, space debris, a hovercraft collision. The physics underneath is standard.</li>
+</ul>
+
+<h2 id="steps">Steps per question</h2>
+<p>Recall of a single fact is rare. A typical calculation chains two or three relations, and the chain often crosses specification sections. Chains reported more than once:</p>
+<ul>
+  <li>charge, then current, then force on a wire</li>
+  <li>electrical power, then efficiency, then kinetic or potential energy gained</li>
+  <li>reading a current or voltage from a graph, then applying \(V = IR\) to the rest of the circuit</li>
+  <li>momentum conservation, then kinetic energy before and after, then average force</li>
+  <li>pressure at depth, then the gas law for trapped air</li>
+  <li>volume by subtraction, then mass from weight, then density</li>
+  <li>energy to change temperature, then energy to change state, then a final temperature</li>
+  <li>weight minus drag, then \(F = ma\)</li>
+</ul>
+
+<h2 id="bycode">Questions by specification code</h2>
+<p>Each line is a topic label with its source. The same data are in <code>past-paper-physics-index.csv</code>.</p>
+<h3>P1 Electricity <span class="meta">(23 questions)</span></h3>
+<p class="sub">P1.1 Electrostatics: 0</p>
+<p class="sub">P1.2 Electric circuits: 23 <span class="meta">(calculation 14, graph or diagram reading 5, paired answers in a table 3, ratio or scaling 1)</span></p>
+<ul><li>Maximum power in a series resistor <span class="meta">NSAA 2016 Q24, 6 options</span></li><li>Ammeter change when a switch closes <span class="meta">NSAA 2016 Q25, 8 options</span></li><li>Charge and voltage for a heater <span class="meta">NSAA 2016 Q29, 8 options</span></li><li>Resistance from charge and voltage <span class="meta">NSAA 2017 Q22, 6 options</span></li><li>Motor current from lifting efficiency <span class="meta">NSAA 2017 Q26, 6 options</span></li><li>Charge from power and voltage <span class="meta">NSAA 2017 Q30, 6 options</span></li><li>Power in a parallel resistor <span class="meta">NSAA 2017 Q36, 5 options</span></li><li>Series resistors: current after one is removed <span class="meta">NSAA 2018 Q20, 7 options</span></li><li>Power dissipated in one resistor <span class="meta">NSAA 2018 Q34, 7 options</span></li><li>Lamp power from a V-I graph <span class="meta">NSAA 2018 Q35, 6 options</span></li><li>Diode I-V graph with a series resistor <span class="meta">NSAA 2019 Q21, 7 options</span></li><li>Resistor network and battery voltage <span class="meta">NSAA 2019 Q32, 7 options</span></li><li>Transmission efficiency and energy wasted <span class="meta">NSAA 2020 Q28, 6 options</span></li><li>Thermistor circuit current at a new temperature <span class="meta">NSAA 2020 Q29, 7 options</span></li><li>Resistor power from charge and time <span class="meta">NSAA 2021 Q21, 8 options</span></li><li>Power when one series lamp fails <span class="meta">NSAA 2021 Q28, 5 options</span></li><li>Filament lamp V-I graph <span class="meta">NSAA 2021 Q31, 6 options</span></li><li>Parallel resistors and charge flow <span class="meta">NSAA 2022 Q24, 8 options</span></li><li>Resistance from ammeter readings <span class="meta">NSAA 2022 Q29, 6 options</span></li><li>Lamp and resistor I-V graphs in series and parallel <span class="meta">NSAA 2022 Q30, 6 options</span></li><li>Heater energy over several minutes <span class="meta">NSAA 2023 Q23, 6 options</span></li><li>Ammeter reading and power after a switch closes <span class="meta">NSAA 2023 Q24, 8 options</span></li><li>Series circuit current from power <span class="meta">NSAA 2023 Q38, 6 options</span></li></ul>
+<h3>P2 Magnetism <span class="meta">(10 questions)</span></h3>
+<p class="sub">P2.1 Properties of magnets: 0</p>
+<p class="sub">P2.2 Field due to a current: 0</p>
+<p class="sub">P2.3 Motor effect: 4 <span class="meta">(calculation 2, paired answers in a table 2)</span></p>
+<ul><li>Magnetic field from balance readings <span class="meta">NSAA 2019 Q29, 6 options</span></li><li>Rod on rails: acceleration and direction <span class="meta">NSAA 2020 Q30, 8 options</span></li><li>Magnetic force balancing the weight of a wire <span class="meta">NSAA 2021 Q32, 8 options</span></li><li>Magnetic force on a current-carrying wire <span class="meta">NSAA 2022 Q21, 8 options</span></li></ul>
+<p class="sub">P2.4 Electromagnetic induction: 2 <span class="meta">(graph or diagram reading 1, conceptual single choice 1)</span></p>
+<ul><li>Induced voltage as a magnet moves <span class="meta">NSAA 2022 Q36, 6 options</span></li><li>Copper ring moving in a magnetic field <span class="meta">NSAA 2023 Q37, 8 options</span></li></ul>
+<p class="sub">P2.5 Transformers: 4 <span class="meta">(calculation 2, paired answers in a table 1, ratio or scaling 1)</span></p>
+<ul><li>Transformer and power lost in cables <span class="meta">NSAA 2019 Q26, 6 options</span></li><li>Transformer primary and lamp currents <span class="meta">NSAA 2020 Q27, 6 options</span></li><li>Transformer efficiency <span class="meta">NSAA 2021 Q23, 8 options</span></li><li>Power station output through transformers <span class="meta">NSAA 2023 Q34, 5 options</span></li></ul>
+<h3>P3 Mechanics <span class="meta">(42 questions)</span></h3>
+<p class="sub">P3.1 Kinematics: 9 <span class="meta">(graph or diagram reading 4, calculation 2, numbered statements 1, paired answers in a table 1, algebraic 1)</span></p>
+<ul><li>What a given y-x graph could represent <span class="meta">NSAA 2016 Q22, 6 options</span></li><li>Distance, displacement and speed from a v-t graph <span class="meta">NSAA 2016 Q32, 8 options</span></li><li>Stopping distance from a v-t graph <span class="meta">NSAA 2017 Q19, 8 options</span></li><li>Average speed from a speed-time graph <span class="meta">NSAA 2018 Q22, 7 options</span></li><li>Fraction of distance at constant velocity <span class="meta">NSAA 2019 Q34, 6 options</span></li><li>Minimum journey time for a train <span class="meta">NSAA 2021 Q34, 7 options</span></li><li>Impact speed of an object dropped on the Moon <span class="meta">NSAA 2023 Q21, 8 options</span></li><li>Average speed over a multi-stage journey <span class="meta">NSAA 2023 Q25, 6 options</span></li><li>Separation of two falling stones <span class="meta">NSAA 2023 Q31, 8 options</span></li></ul>
+<p class="sub">P3.2 Forces: 1 <span class="meta">(numbered statements 1)</span></p>
+<ul><li>Unit combinations equivalent to a mass <span class="meta">NSAA 2017 Q32, 6 options</span></li></ul>
+<p class="sub">P3.3 Force and extension: 3 <span class="meta">(numbered statements 1, calculation 1, graph or diagram reading 1)</span></p>
+<ul><li>Hooke&#x27;s law and Newton&#x27;s third law <span class="meta">NSAA 2019 Q24, 8 options</span></li><li>Energy stored in a compressed spring <span class="meta">NSAA 2021 Q27, 6 options</span></li><li>Force from a stored-energy graph <span class="meta">NSAA 2023 Q26, 8 options</span></li></ul>
+<p class="sub">P3.4 Newton's laws: 6 <span class="meta">(calculation 3, numbered statements 1, graph or diagram reading 1, conceptual single choice 1)</span></p>
+<ul><li>Tension with an accelerating pulley load <span class="meta">NSAA 2016 Q28, 8 options</span></li><li>Parachutist: energy and Newton&#x27;s third law <span class="meta">NSAA 2017 Q33, 8 options</span></li><li>Mass of a falling rock with air resistance <span class="meta">NSAA 2018 Q28, 8 options</span></li><li>Resultant force from a distance-time graph <span class="meta">NSAA 2020 Q33, 7 options</span></li><li>Rocket acceleration under constant force <span class="meta">NSAA 2020 Q40, 7 options</span></li><li>Acceleration with resistive forces <span class="meta">NSAA 2021 Q24, 5 options</span></li></ul>
+<p class="sub">P3.5 Mass and weight: 2 <span class="meta">(graph or diagram reading 1, algebraic 1)</span></p>
+<ul><li>Drag constant from a distance-time graph <span class="meta">NSAA 2018 Q31, 5 options</span></li><li>Terminal speed of a falling sphere <span class="meta">NSAA 2020 Q37, 8 options</span></li></ul>
+<p class="sub">P3.6 Momentum: 8 <span class="meta">(calculation 5, algebraic 1, paired answers in a table 1, graph or diagram reading 1)</span></p>
+<ul><li>Alpha particle kinetic energy after decay <span class="meta">NSAA 2016 Q35, 5 options</span></li><li>Momentum in a train collision <span class="meta">NSAA 2017 Q31, 5 options</span></li><li>Mass from momentum and kinetic energy <span class="meta">NSAA 2018 Q26, 5 options</span></li><li>Collision: kinetic energy, momentum and force <span class="meta">NSAA 2019 Q33, 8 options</span></li><li>Kinetic energy lost in a trolley collision <span class="meta">NSAA 2020 Q32, 8 options</span></li><li>Force from a momentum-time graph <span class="meta">NSAA 2021 Q29, 8 options</span></li><li>Impulse in a debris impact <span class="meta">NSAA 2022 Q25, 6 options</span></li><li>Average contact force when a ball bounces <span class="meta">NSAA 2022 Q31, 5 options</span></li></ul>
+<p class="sub">P3.7 Energy: 13 <span class="meta">(calculation 10, ratio or scaling 2, paired answers in a table 1)</span></p>
+<ul><li>Motor efficiency and energy lost <span class="meta">NSAA 2017 Q23, 6 options</span></li><li>Kinetic energy comparison of two cars <span class="meta">NSAA 2017 Q35, 5 options</span></li><li>Energy wasted by a lamp <span class="meta">NSAA 2018 Q23, 6 options</span></li><li>Car kinetic energy from motor power <span class="meta">NSAA 2018 Q25, 5 options</span></li><li>Work and power when lifting loads <span class="meta">NSAA 2019 Q20, 8 options</span></li><li>Resultant force from a kinetic energy change <span class="meta">NSAA 2019 Q31, 6 options</span></li><li>Work done against drag <span class="meta">NSAA 2020 Q38, 5 options</span></li><li>Speed of a load released by a spring <span class="meta">NSAA 2020 Q39, 8 options</span></li><li>Average air resistance on a skydiver <span class="meta">NSAA 2021 Q36, 5 options</span></li><li>Work done against resistive forces <span class="meta">NSAA 2022 Q26, 6 options</span></li><li>Energy wasted by an electric motor <span class="meta">NSAA 2022 Q28, 8 options</span></li><li>Height reached by a spring-launched slider <span class="meta">NSAA 2022 Q37, 6 options</span></li><li>Stopping a spacecraft with a force <span class="meta">NSAA 2023 Q22, 6 options</span></li></ul>
+<h3>P4 Thermal physics <span class="meta">(13 questions)</span></h3>
+<p class="sub">P4.1 Conduction: 5 <span class="meta">(paired answers in a table 2, algebraic 1, numbered statements 1, graph or diagram reading 1)</span></p>
+<ul><li>Conduction rate along a bar <span class="meta">NSAA 2016 Q21, 8 options</span></li><li>Heat flow rate through a metal bar <span class="meta">NSAA 2018 Q24, 8 options</span></li><li>Conduction through a copper bar <span class="meta">NSAA 2019 Q28, 8 options</span></li><li>Conduction rate in a copper bar <span class="meta">NSAA 2022 Q23, 6 options</span></li><li>Temperature profile through two layers <span class="meta">NSAA 2023 Q32, 5 options</span></li></ul>
+<p class="sub">P4.2 Convection: 1 <span class="meta">(numbered statements 1)</span></p>
+<ul><li>Convection and density change <span class="meta">NSAA 2017 Q20, 8 options</span></li></ul>
+<p class="sub">P4.3 Thermal radiation: 3 <span class="meta">(ratio or scaling 1, paired answers in a table 1, numbered statements 1)</span></p>
+<ul><li>Radiated power scaling with radius and temperature <span class="meta">NSAA 2016 Q26, 8 options</span></li><li>Convection and radiation from heated balls <span class="meta">NSAA 2016 Q31, 8 options</span></li><li>Insulation of a cold storage vessel <span class="meta">NSAA 2020 Q26, 8 options</span></li></ul>
+<p class="sub">P4.4 Heat capacity: 4 <span class="meta">(calculation 3, algebraic 1)</span></p>
+<ul><li>Temperature rise from specific heat capacity <span class="meta">NSAA 2019 Q23, 5 options</span></li><li>Heat loss from a soldering tip <span class="meta">NSAA 2020 Q21, 7 options</span></li><li>Specific heat capacity from a graph gradient <span class="meta">NSAA 2021 Q35, 8 options</span></li><li>Calorimetry with a hot liquid <span class="meta">NSAA 2022 Q35, 5 options</span></li></ul>
+<h3>P5 Matter <span class="meta">(17 questions)</span></h3>
+<p class="sub">P5.1 States of matter: 0</p>
+<p class="sub">P5.2 Ideal gases: 5 <span class="meta">(calculation 3, paired answers in a table 1, ratio or scaling 1)</span></p>
+<ul><li>Trapped air in a submerged cylinder <span class="meta">NSAA 2019 Q25, 6 options</span></li><li>Gas compression: molecular speed and collision rate <span class="meta">NSAA 2020 Q23, 6 options</span></li><li>Gas density after a pressure change <span class="meta">NSAA 2021 Q22, 6 options</span></li><li>Air density under a piston <span class="meta">NSAA 2022 Q38, 6 options</span></li><li>Gas volume in a syringe at half depth <span class="meta">NSAA 2023 Q40, 8 options</span></li></ul>
+<p class="sub">P5.3 State changes: 3 <span class="meta">(calculation 2, graph or diagram reading 1)</span></p>
+<ul><li>Latent heat from a temperature-time graph <span class="meta">NSAA 2019 Q27, 6 options</span></li><li>Final temperature after ice melts <span class="meta">NSAA 2021 Q38, 6 options</span></li><li>Equilibrium temperature of ice and water <span class="meta">NSAA 2023 Q33, 7 options</span></li></ul>
+<p class="sub">P5.4 Density: 5 <span class="meta">(calculation 4, algebraic 1)</span></p>
+<ul><li>Density of a block with a hole <span class="meta">NSAA 2016 Q30, 8 options</span></li><li>Mass percentage in an alloy from densities <span class="meta">NSAA 2016 Q34, 8 options</span></li><li>Mass of a measuring cylinder from two liquids <span class="meta">NSAA 2018 Q30, 5 options</span></li><li>Mass of a block with a cylindrical hole <span class="meta">NSAA 2019 Q35, 8 options</span></li><li>Total mass of packed cubes <span class="meta">NSAA 2020 Q34, 6 options</span></li></ul>
+<p class="sub">P5.5 Pressure: 4 <span class="meta">(calculation 4)</span></p>
+<ul><li>Pressure under two liquid layers <span class="meta">NSAA 2021 Q39, 8 options</span></li><li>Pressure exerted by different faces of a cuboid <span class="meta">NSAA 2022 Q40, 5 options</span></li><li>Density from pressure and dimensions <span class="meta">NSAA 2023 Q28, 6 options</span></li><li>Initial acceleration of a floating block <span class="meta">NSAA 2023 Q39, 6 options</span></li></ul>
+<h3>P6 Waves <span class="meta">(26 questions)</span></h3>
+<p class="sub">P6.1 Wave properties: 10 <span class="meta">(calculation 7, graph or diagram reading 1, numbered statements 1, paired answers in a table 1)</span></p>
+<ul><li>Distance travelled by a particle in a wave <span class="meta">NSAA 2016 Q27, 6 options</span></li><li>Wave speed from two graphs <span class="meta">NSAA 2017 Q29, 6 options</span></li><li>Distance travelled by a particle in a wave <span class="meta">NSAA 2018 Q29, 6 options</span></li><li>Seismic waves reaching detectors <span class="meta">NSAA 2018 Q36, 8 options</span></li><li>Wave amplitude and wavelength <span class="meta">NSAA 2019 Q19, 8 options</span></li><li>Ocean wave speed from timing <span class="meta">NSAA 2020 Q35, 5 options</span></li><li>Wavelength from ship and wave speeds <span class="meta">NSAA 2021 Q30, 8 options</span></li><li>Displacement on a transverse wave at a given time <span class="meta">NSAA 2022 Q32, 5 options</span></li><li>Distance from P-wave and S-wave arrival times <span class="meta">NSAA 2022 Q39, 5 options</span></li><li>Particle speed in a transverse wave <span class="meta">NSAA 2023 Q36, 5 options</span></li></ul>
+<p class="sub">P6.2 Wave behaviour: 5 <span class="meta">(paired answers in a table 4, calculation 1)</span></p>
+<ul><li>Redshift: frequency and wavelength change <span class="meta">NSAA 2016 Q19, 6 options</span></li><li>Wave speed in shallower water <span class="meta">NSAA 2018 Q32, 6 options</span></li><li>Refraction angles and wave speed <span class="meta">NSAA 2020 Q24, 8 options</span></li><li>Doppler effect for light <span class="meta">NSAA 2021 Q25, 8 options</span></li><li>Echo from a moving reflector <span class="meta">NSAA 2022 Q22, 8 options</span></li></ul>
+<p class="sub">P6.3 Optics: 2 <span class="meta">(conceptual single choice 1, calculation 1)</span></p>
+<ul><li>Rotating a mirror to redirect a ray <span class="meta">NSAA 2023 Q29, 6 options</span></li><li>Glass thickness from extra oscillations <span class="meta">NSAA 2023 Q35, 6 options</span></li></ul>
+<p class="sub">P6.4 Sound: 3 <span class="meta">(calculation 1, algebraic 1, graph or diagram reading 1)</span></p>
+<ul><li>Echo timing between two buildings <span class="meta">NSAA 2016 Q36, 7 options</span></li><li>Crack position from ultrasound timing <span class="meta">NSAA 2021 Q40, 6 options</span></li><li>Crack depth from ultrasound pulse timing <span class="meta">NSAA 2022 Q27, 6 options</span></li></ul>
+<p class="sub">P6.5 Electromagnetic spectrum: 6 <span class="meta">(paired answers in a table 2, calculation 2, conceptual single choice 1, numbered statements 1)</span></p>
+<ul><li>Electromagnetic spectrum, audible and visible ranges <span class="meta">NSAA 2017 Q21, 6 options</span></li><li>Locating a gamma source from timing <span class="meta">NSAA 2017 Q24, 6 options</span></li><li>Ultraviolet frequency from wavelength <span class="meta">NSAA 2018 Q21, 8 options</span></li><li>Electromagnetic wave speed and frequency ratios <span class="meta">NSAA 2019 Q22, 8 options</span></li><li>Frequency range of an electromagnetic source <span class="meta">NSAA 2020 Q31, 5 options</span></li><li>Electromagnetic spectrum and frequency checks <span class="meta">NSAA 2021 Q33, 8 options</span></li></ul>
+<h3>P7 Radioactivity <span class="meta">(21 questions)</span></h3>
+<p class="sub">P7.1 Atomic structure: 4 <span class="meta">(ratio or scaling 1, graph or diagram reading 1, algebraic 1, conceptual single choice 1)</span></p>
+<ul><li>Density ratio of atom to nucleus <span class="meta">NSAA 2017 Q28, 6 options</span></li><li>Isotope and ion structure diagrams <span class="meta">NSAA 2020 Q22, 7 options</span></li><li>Neutron number of a nuclide <span class="meta">NSAA 2021 Q26, 7 options</span></li><li>Identifying isotopes from particle counts <span class="meta">NSAA 2022 Q33, 8 options</span></li></ul>
+<p class="sub">P7.2 Radioactive decay: 9 <span class="meta">(paired answers in a table 3, conceptual single choice 2, calculation 2, numbered statements 1, algebraic 1)</span></p>
+<ul><li>Alpha and beta emissions in a decay <span class="meta">NSAA 2016 Q20, 5 options</span></li><li>Valid fission diagrams <span class="meta">NSAA 2016 Q23, 8 options</span></li><li>Balancing a fission equation <span class="meta">NSAA 2017 Q25, 6 options</span></li><li>Possible nuclides in a decay chain <span class="meta">NSAA 2017 Q27, 8 options</span></li><li>Proton change after alpha and beta decays <span class="meta">NSAA 2018 Q19, 8 options</span></li><li>Fission products: neutrons and protons <span class="meta">NSAA 2018 Q33, 8 options</span></li><li>Alpha and beta decay chain <span class="meta">NSAA 2019 Q30, 5 options</span></li><li>Beta emissions in a uranium decay chain <span class="meta">NSAA 2020 Q25, 6 options</span></li><li>Nuclide after beta decay <span class="meta">NSAA 2023 Q27, 8 options</span></li></ul>
+<p class="sub">P7.3 Ionising radiation: 0</p>
+<p class="sub">P7.4 Half-life: 8 <span class="meta">(calculation 4, graph or diagram reading 3, ratio or scaling 1)</span></p>
+<ul><li>Decay curves for parent and daughter nuclei <span class="meta">NSAA 2016 Q33, 5 options</span></li><li>Product fraction with two half-lives <span class="meta">NSAA 2017 Q34, 6 options</span></li><li>Background count and half-life from a graph <span class="meta">NSAA 2018 Q27, 8 options</span></li><li>Atom ratio after two half-lives <span class="meta">NSAA 2019 Q36, 5 options</span></li><li>Count rate with background <span class="meta">NSAA 2020 Q36, 8 options</span></li><li>Ratio of decay products <span class="meta">NSAA 2021 Q37, 6 options</span></li><li>Half-life from a decay graph <span class="meta">NSAA 2022 Q34, 6 options</span></li><li>When two decaying samples have equal atom numbers <span class="meta">NSAA 2023 Q30, 6 options</span></li></ul>
+
+<h2 id="rules">Draft house rules</h2>
+<p>These follow from the sections above. They are a starting point to change once the official specimen test has been worked through.</p>
+<ol>
+  <li>Tag every question with one primary specification code and, where the chain crosses sections, a secondary code.</li>
+  <li>Give each question five to eight options and never four. Use eight for paired answers and numbered statements.</li>
+  <li>Aim for the format mix in the table above across the bank, so that about half the questions are calculations.</li>
+  <li>Write the arithmetic first and confirm it can be done by hand in under a minute. Use two-significant-figure data, \(g = 10\ \text{N kg}^{-1}\), and powers of ten that cancel.</li>
+  <li>State every constant and assumption in brackets in the stem.</li>
+  <li>Build each wrong option from a named slip in the table above, and record which slip it is. A wrong option with no slip behind it should be replaced.</li>
+  <li>Put at least one unit conversion in roughly a third of the calculations.</li>
+  <li>Use contexts students have not met in class, with standard physics underneath.</li>
+  <li>Write units with negative indices and label figures "[diagram not to scale]".</li>
+</ol>
+
+<h2 id="todo">Still to do</h2>
+<ul>
+  <li>Check a sample of rows against the papers, and mark which questions carry the out-of-specification cross.</li>
+  <li>Work through the official ESAT Physics specimen and sample tests. They are the only questions written for the ESAT, and they may differ from these papers in option count or format mix.</li>
+  <li>Read the rest of the official Physics guide and correct the provisional sub-codes against it.</li>
+  <li>Collect the difficulty of each question. The answer keys give only the correct letter, so difficulty would have to come from students' results.</li>
+</ul>
+</main>
+</div>
+</body>
+</html>
