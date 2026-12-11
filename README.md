@@ -27,15 +27,14 @@ Research phase. Nothing has been built yet.
 | Path | Contents |
 | --- | --- |
 | `research/ESAT-Physics-research-summary.html` | Test format, specification outline, scoring, official materials, other free resources and copyright notes, with links to every source. Open it in a browser. |
-| `research/ESAT-Physics-style-catalogue.html` | How the predecessor papers' physics questions are built: balance of content, formats, option counts, arithmetic, wrong-answer patterns and wording, with draft house rules for original questions. Machine-read and not yet spot-checked. |
-| `research/past-paper-physics-index.csv` | One row per NSAA Section 1 physics question, 2016 to 2023: topic label, provisional specification code, option count and format. No question text. |
+| `research/ESAT-Physics-style-catalogue.html` | How the predecessor papers' physics questions are built: balance of content, formats, option counts, arithmetic, wrong-answer patterns and wording, with draft house rules for original questions. Option counts and crossed-out questions have been checked against the PDFs. |
+| `research/past-paper-physics-index.csv` | One row per NSAA Section 1 physics question, 2016 to 2023: topic label, specification code, option count and format. No question text. |
 | `scripts/Get-ESAT-Files.ps1` | Downloads the official specification, guides, past papers and reports into a local `official-files` folder. Not yet run. |
 
 The official PDFs are not stored here. `official-files/` and all `.pdf` files are ignored by git.
 
 ## Next steps
 
-1. Spot-check the style catalogue against the papers and mark the questions crossed out as outside the ESAT specification.
-2. Work through the official Physics specimen and sample tests by hand and note how the explained answers are laid out.
-3. Read the rest of the official Physics guide and correct the provisional specification codes.
-4. Decide the question data format and the order in which specification sections get written.
+1. Work through the official Physics specimen and sample tests by hand. The specimen has a non-disclosure agreement, so notes on it stay out of this repository.
+2. Check the format column of the question index against the papers.
+3. Decide the question data format, the difficulty scale and the order in which specification sections get written.

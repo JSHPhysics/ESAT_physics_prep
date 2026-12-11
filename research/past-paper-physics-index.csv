@@ -1,153 +1,153 @@
-paper,year,question,topic,provisional_spec_code,options,format
-NSAA Section 1,2016,19,Redshift: frequency and wavelength change,P6.2,6,Paired answers in a table
-NSAA Section 1,2016,20,Alpha and beta emissions in a decay,P7.2,5,Conceptual single choice
-NSAA Section 1,2016,21,Conduction rate along a bar,P4.1,8,Paired answers in a table
-NSAA Section 1,2016,22,What a given y-x graph could represent,P3.1,6,Numbered statements
-NSAA Section 1,2016,23,Valid fission diagrams,P7.2,8,Numbered statements
-NSAA Section 1,2016,24,Maximum power in a series resistor,P1.2,6,Calculation
-NSAA Section 1,2016,25,Ammeter change when a switch closes,P1.2,8,Calculation
-NSAA Section 1,2016,26,Radiated power scaling with radius and temperature,P4.3,8,Ratio or scaling
-NSAA Section 1,2016,27,Distance travelled by a particle in a wave,P6.1,6,Calculation
-NSAA Section 1,2016,28,Tension with an accelerating pulley load,P3.4,8,Calculation
-NSAA Section 1,2016,29,Charge and voltage for a heater,P1.2,8,Paired answers in a table
-NSAA Section 1,2016,30,Density of a block with a hole,P5.4,8,Calculation
-NSAA Section 1,2016,31,Convection and radiation from heated balls,P4.3,8,Paired answers in a table
-NSAA Section 1,2016,32,"Distance, displacement and speed from a v-t graph",P3.1,8,Paired answers in a table
-NSAA Section 1,2016,33,Decay curves for parent and daughter nuclei,P7.4,5,Graph or diagram reading
-NSAA Section 1,2016,34,Mass percentage in an alloy from densities,P5.4,8,Algebraic
-NSAA Section 1,2016,35,Alpha particle kinetic energy after decay,P3.6,5,Algebraic
-NSAA Section 1,2016,36,Echo timing between two buildings,P6.4,7,Calculation
-NSAA Section 1,2017,19,Stopping distance from a v-t graph,P3.1,8,Graph or diagram reading
-NSAA Section 1,2017,20,Convection and density change,P4.2,8,Numbered statements
-NSAA Section 1,2017,21,"Electromagnetic spectrum, audible and visible ranges",P6.5,6,Paired answers in a table
-NSAA Section 1,2017,22,Resistance from charge and voltage,P1.2,6,Calculation
-NSAA Section 1,2017,23,Motor efficiency and energy lost,P3.7,6,Calculation
-NSAA Section 1,2017,24,Locating a gamma source from timing,P6.5,6,Calculation
-NSAA Section 1,2017,25,Balancing a fission equation,P7.2,6,Algebraic
-NSAA Section 1,2017,26,Motor current from lifting efficiency,P1.2,6,Calculation
-NSAA Section 1,2017,27,Possible nuclides in a decay chain,P7.2,8,Paired answers in a table
-NSAA Section 1,2017,28,Density ratio of atom to nucleus,P7.1,6,Ratio or scaling
-NSAA Section 1,2017,29,Wave speed from two graphs,P6.1,6,Graph or diagram reading
-NSAA Section 1,2017,30,Charge from power and voltage,P1.2,6,Calculation
-NSAA Section 1,2017,31,Momentum in a train collision,P3.6,5,Calculation
-NSAA Section 1,2017,32,Unit combinations equivalent to a mass,P3.2,6,Numbered statements
-NSAA Section 1,2017,33,Parachutist: energy and Newton's third law,P3.4,8,Numbered statements
-NSAA Section 1,2017,34,Product fraction with two half-lives,P7.4,6,Calculation
-NSAA Section 1,2017,35,Kinetic energy comparison of two cars,P3.7,5,Ratio or scaling
-NSAA Section 1,2017,36,Power in a parallel resistor,P1.2,5,Calculation
-NSAA Section 1,2018,19,Proton change after alpha and beta decays,P7.2,8,Calculation
-NSAA Section 1,2018,20,Series resistors: current after one is removed,P1.2,7,Calculation
-NSAA Section 1,2018,21,Ultraviolet frequency from wavelength,P6.5,8,Calculation
-NSAA Section 1,2018,22,Average speed from a speed-time graph,P3.1,7,Graph or diagram reading
-NSAA Section 1,2018,23,Energy wasted by a lamp,P3.7,6,Calculation
-NSAA Section 1,2018,24,Heat flow rate through a metal bar,P4.1,8,Algebraic
-NSAA Section 1,2018,25,Car kinetic energy from motor power,P3.7,5,Calculation
-NSAA Section 1,2018,26,Mass from momentum and kinetic energy,P3.6,5,Calculation
-NSAA Section 1,2018,27,Background count and half-life from a graph,P7.4,8,Graph or diagram reading
-NSAA Section 1,2018,28,Mass of a falling rock with air resistance,P3.4,8,Calculation
-NSAA Section 1,2018,29,Distance travelled by a particle in a wave,P6.1,6,Calculation
-NSAA Section 1,2018,30,Mass of a measuring cylinder from two liquids,P5.4,5,Calculation
-NSAA Section 1,2018,31,Drag constant from a distance-time graph,P3.5,5,Graph or diagram reading
-NSAA Section 1,2018,32,Wave speed in shallower water,P6.2,6,Calculation
-NSAA Section 1,2018,33,Fission products: neutrons and protons,P7.2,8,Paired answers in a table
-NSAA Section 1,2018,34,Power dissipated in one resistor,P1.2,7,Calculation
-NSAA Section 1,2018,35,Lamp power from a V-I graph,P1.2,6,Graph or diagram reading
-NSAA Section 1,2018,36,Seismic waves reaching detectors,P6.1,8,Numbered statements
-NSAA Section 1,2019,19,Wave amplitude and wavelength,P6.1,8,Paired answers in a table
-NSAA Section 1,2019,20,Work and power when lifting loads,P3.7,8,Paired answers in a table
-NSAA Section 1,2019,21,Diode I-V graph with a series resistor,P1.2,7,Graph or diagram reading
-NSAA Section 1,2019,22,Electromagnetic wave speed and frequency ratios,P6.5,8,Paired answers in a table
-NSAA Section 1,2019,23,Temperature rise from specific heat capacity,P4.4,5,Calculation
-NSAA Section 1,2019,24,Hooke's law and Newton's third law,P3.3,8,Numbered statements
-NSAA Section 1,2019,25,Trapped air in a submerged cylinder,P5.2,6,Calculation
-NSAA Section 1,2019,26,Transformer and power lost in cables,P2.5,6,Calculation
-NSAA Section 1,2019,27,Latent heat from a temperature-time graph,P5.3,6,Graph or diagram reading
-NSAA Section 1,2019,28,Conduction through a copper bar,P4.1,8,Paired answers in a table
-NSAA Section 1,2019,29,Magnetic field from balance readings,P2.3,6,Calculation
-NSAA Section 1,2019,30,Alpha and beta decay chain,P7.2,5,Paired answers in a table
-NSAA Section 1,2019,31,Resultant force from a kinetic energy change,P3.7,6,Calculation
-NSAA Section 1,2019,32,Resistor network and battery voltage,P1.2,7,Calculation
-NSAA Section 1,2019,33,"Collision: kinetic energy, momentum and force",P3.6,8,Paired answers in a table
-NSAA Section 1,2019,34,Fraction of distance at constant velocity,P3.1,6,Graph or diagram reading
-NSAA Section 1,2019,35,Mass of a block with a cylindrical hole,P5.4,8,Calculation
-NSAA Section 1,2019,36,Atom ratio after two half-lives,P7.4,5,Ratio or scaling
-NSAA Section 1,2020,21,Heat loss from a soldering tip,P4.4,7,Calculation
-NSAA Section 1,2020,22,Isotope and ion structure diagrams,P7.1,7,Graph or diagram reading
-NSAA Section 1,2020,23,Gas compression: molecular speed and collision rate,P5.2,6,Paired answers in a table
-NSAA Section 1,2020,24,Refraction angles and wave speed,P6.2,8,Paired answers in a table
-NSAA Section 1,2020,25,Beta emissions in a uranium decay chain,P7.2,6,Calculation
-NSAA Section 1,2020,26,Insulation of a cold storage vessel,P4.3,8,Numbered statements
-NSAA Section 1,2020,27,Transformer primary and lamp currents,P2.5,6,Paired answers in a table
-NSAA Section 1,2020,28,Transmission efficiency and energy wasted,P1.2,6,Paired answers in a table
-NSAA Section 1,2020,29,Thermistor circuit current at a new temperature,P1.2,7,Graph or diagram reading
-NSAA Section 1,2020,30,Rod on rails: acceleration and direction,P2.3,8,Paired answers in a table
-NSAA Section 1,2020,31,Frequency range of an electromagnetic source,P6.5,5,Conceptual single choice
-NSAA Section 1,2020,32,Kinetic energy lost in a trolley collision,P3.6,8,Calculation
-NSAA Section 1,2020,33,Resultant force from a distance-time graph,P3.4,7,Graph or diagram reading
-NSAA Section 1,2020,34,Total mass of packed cubes,P5.4,6,Calculation
-NSAA Section 1,2020,35,Ocean wave speed from timing,P6.1,5,Calculation
-NSAA Section 1,2020,36,Count rate with background,P7.4,8,Calculation
-NSAA Section 1,2020,37,Terminal speed of a falling sphere,P3.5,8,Algebraic
-NSAA Section 1,2020,38,Work done against drag,P3.7,5,Calculation
-NSAA Section 1,2020,39,Speed of a load released by a spring,P3.7,8,Calculation
-NSAA Section 1,2020,40,Rocket acceleration under constant force,P3.4,7,Conceptual single choice
-NSAA Section 1,2021,21,Resistor power from charge and time,P1.2,8,Calculation
-NSAA Section 1,2021,22,Gas density after a pressure change,P5.2,6,Ratio or scaling
-NSAA Section 1,2021,23,Transformer efficiency,P2.5,8,Calculation
-NSAA Section 1,2021,24,Acceleration with resistive forces,P3.4,5,Calculation
-NSAA Section 1,2021,25,Doppler effect for light,P6.2,8,Paired answers in a table
-NSAA Section 1,2021,26,Neutron number of a nuclide,P7.1,7,Algebraic
-NSAA Section 1,2021,27,Energy stored in a compressed spring,P3.3,6,Calculation
-NSAA Section 1,2021,28,Power when one series lamp fails,P1.2,5,Ratio or scaling
-NSAA Section 1,2021,29,Force from a momentum-time graph,P3.6,8,Graph or diagram reading
-NSAA Section 1,2021,30,Wavelength from ship and wave speeds,P6.1,8,Calculation
-NSAA Section 1,2021,31,Filament lamp V-I graph,P1.2,6,Graph or diagram reading
-NSAA Section 1,2021,32,Magnetic force balancing the weight of a wire,P2.3,8,Paired answers in a table
-NSAA Section 1,2021,33,Electromagnetic spectrum and frequency checks,P6.5,8,Numbered statements
-NSAA Section 1,2021,34,Minimum journey time for a train,P3.1,7,Calculation
-NSAA Section 1,2021,35,Specific heat capacity from a graph gradient,P4.4,8,Algebraic
-NSAA Section 1,2021,36,Average air resistance on a skydiver,P3.7,5,Calculation
-NSAA Section 1,2021,37,Ratio of decay products,P7.4,6,Calculation
-NSAA Section 1,2021,38,Final temperature after ice melts,P5.3,6,Calculation
-NSAA Section 1,2021,39,Pressure under two liquid layers,P5.5,8,Calculation
-NSAA Section 1,2021,40,Crack position from ultrasound timing,P6.4,6,Algebraic
-NSAA Section 1,2022,21,Magnetic force on a current-carrying wire,P2.3,8,Calculation
-NSAA Section 1,2022,22,Echo from a moving reflector,P6.2,8,Paired answers in a table
-NSAA Section 1,2022,23,Conduction rate in a copper bar,P4.1,6,Numbered statements
-NSAA Section 1,2022,24,Parallel resistors and charge flow,P1.2,8,Calculation
-NSAA Section 1,2022,25,Impulse in a debris impact,P3.6,6,Calculation
-NSAA Section 1,2022,26,Work done against resistive forces,P3.7,6,Calculation
-NSAA Section 1,2022,27,Crack depth from ultrasound pulse timing,P6.4,6,Graph or diagram reading
-NSAA Section 1,2022,28,Energy wasted by an electric motor,P3.7,8,Calculation
-NSAA Section 1,2022,29,Resistance from ammeter readings,P1.2,6,Calculation
-NSAA Section 1,2022,30,Lamp and resistor I-V graphs in series and parallel,P1.2,6,Graph or diagram reading
-NSAA Section 1,2022,31,Average contact force when a ball bounces,P3.6,5,Calculation
-NSAA Section 1,2022,32,Displacement on a transverse wave at a given time,P6.1,5,Calculation
-NSAA Section 1,2022,33,Identifying isotopes from particle counts,P7.1,8,Conceptual single choice
-NSAA Section 1,2022,34,Half-life from a decay graph,P7.4,6,Graph or diagram reading
-NSAA Section 1,2022,35,Calorimetry with a hot liquid,P4.4,5,Calculation
-NSAA Section 1,2022,36,Induced voltage as a magnet moves,P2.4,6,Graph or diagram reading
-NSAA Section 1,2022,37,Height reached by a spring-launched slider,P3.7,6,Ratio or scaling
-NSAA Section 1,2022,38,Air density under a piston,P5.2,6,Calculation
-NSAA Section 1,2022,39,Distance from P-wave and S-wave arrival times,P6.1,5,Calculation
-NSAA Section 1,2022,40,Pressure exerted by different faces of a cuboid,P5.5,5,Calculation
-NSAA Section 1,2023,21,Impact speed of an object dropped on the Moon,P3.1,8,Algebraic
-NSAA Section 1,2023,22,Stopping a spacecraft with a force,P3.7,6,Calculation
-NSAA Section 1,2023,23,Heater energy over several minutes,P1.2,6,Calculation
-NSAA Section 1,2023,24,Ammeter reading and power after a switch closes,P1.2,8,Paired answers in a table
-NSAA Section 1,2023,25,Average speed over a multi-stage journey,P3.1,6,Calculation
-NSAA Section 1,2023,26,Force from a stored-energy graph,P3.3,8,Graph or diagram reading
-NSAA Section 1,2023,27,Nuclide after beta decay,P7.2,8,Conceptual single choice
-NSAA Section 1,2023,28,Density from pressure and dimensions,P5.5,6,Calculation
-NSAA Section 1,2023,29,Rotating a mirror to redirect a ray,P6.3,6,Conceptual single choice
-NSAA Section 1,2023,30,When two decaying samples have equal atom numbers,P7.4,6,Calculation
-NSAA Section 1,2023,31,Separation of two falling stones,P3.1,8,Graph or diagram reading
-NSAA Section 1,2023,32,Temperature profile through two layers,P4.1,5,Graph or diagram reading
-NSAA Section 1,2023,33,Equilibrium temperature of ice and water,P5.3,7,Calculation
-NSAA Section 1,2023,34,Power station output through transformers,P2.5,5,Ratio or scaling
-NSAA Section 1,2023,35,Glass thickness from extra oscillations,P6.3,6,Calculation
-NSAA Section 1,2023,36,Particle speed in a transverse wave,P6.1,5,Calculation
-NSAA Section 1,2023,37,Copper ring moving in a magnetic field,P2.4,8,Conceptual single choice
-NSAA Section 1,2023,38,Series circuit current from power,P1.2,6,Calculation
-NSAA Section 1,2023,39,Initial acceleration of a floating block,P5.5,6,Calculation
-NSAA Section 1,2023,40,Gas volume in a syringe at half depth,P5.2,8,Calculation
+paper,year,question,topic,spec_code,options,options_checked_against_pdf,format,crossed_out_by_uat_uk
+NSAA Section 1,2016,19,Redshift: frequency and wavelength change,P6.2,6,yes,Paired answers in a table,no
+NSAA Section 1,2016,20,Alpha and beta emissions in a decay,P7.2,5,yes,Conceptual single choice,no
+NSAA Section 1,2016,21,Conduction rate along a bar,P4.1,8,yes,Paired answers in a table,no
+NSAA Section 1,2016,22,What a given y-x graph could represent,P3.1,6,yes,Numbered statements,no
+NSAA Section 1,2016,23,Valid fission diagrams,P7.2,8,yes,Numbered statements,no
+NSAA Section 1,2016,24,Maximum power in a series resistor,P1.2,6,yes,Calculation,no
+NSAA Section 1,2016,25,Ammeter change when a switch closes,P1.2,8,yes,Calculation,no
+NSAA Section 1,2016,26,Radiated power scaling with radius and temperature,P4.3,8,yes,Ratio or scaling,no
+NSAA Section 1,2016,27,Distance travelled by a particle in a wave,P6.1,6,yes,Calculation,no
+NSAA Section 1,2016,28,Tension with an accelerating pulley load,P3.4,8,yes,Calculation,no
+NSAA Section 1,2016,29,Charge and voltage for a heater,P1.2,8,yes,Paired answers in a table,no
+NSAA Section 1,2016,30,Density of a block with a hole,P5.4,8,yes,Calculation,no
+NSAA Section 1,2016,31,Convection and radiation from heated balls,P4.3,8,yes,Paired answers in a table,no
+NSAA Section 1,2016,32,"Distance, displacement and speed from a v-t graph",P3.1,8,yes,Paired answers in a table,no
+NSAA Section 1,2016,33,Decay curves for parent and daughter nuclei,P7.4,5,yes,Graph or diagram reading,no
+NSAA Section 1,2016,34,Mass percentage in an alloy from densities,P5.4,8,yes,Algebraic,no
+NSAA Section 1,2016,35,Alpha particle kinetic energy after decay,P3.6,5,yes,Algebraic,no
+NSAA Section 1,2016,36,Echo timing between two buildings,P6.4,7,yes,Calculation,no
+NSAA Section 1,2017,19,Stopping distance from a v-t graph,P3.1,8,yes,Graph or diagram reading,no
+NSAA Section 1,2017,20,Convection and density change,P4.2,8,yes,Numbered statements,no
+NSAA Section 1,2017,21,"Electromagnetic spectrum, audible and visible ranges",P6.5,6,yes,Paired answers in a table,no
+NSAA Section 1,2017,22,Resistance from charge and voltage,P1.2,6,yes,Calculation,no
+NSAA Section 1,2017,23,Motor efficiency and energy lost,P3.7,6,yes,Calculation,no
+NSAA Section 1,2017,24,Locating a gamma source from timing,P6.5,6,yes,Calculation,no
+NSAA Section 1,2017,25,Balancing a fission equation,P7.2,6,yes,Algebraic,no
+NSAA Section 1,2017,26,Motor current from lifting efficiency,P1.2,6,yes,Calculation,no
+NSAA Section 1,2017,27,Possible nuclides in a decay chain,P7.2,8,yes,Paired answers in a table,no
+NSAA Section 1,2017,28,Density ratio of atom to nucleus,P7.1,6,yes,Ratio or scaling,no
+NSAA Section 1,2017,29,Wave speed from two graphs,P6.1,6,yes,Graph or diagram reading,no
+NSAA Section 1,2017,30,Charge from power and voltage,P1.2,6,yes,Calculation,no
+NSAA Section 1,2017,31,Momentum in a train collision,P3.6,5,yes,Calculation,no
+NSAA Section 1,2017,32,Unit combinations equivalent to a mass,P3.2,6,yes,Numbered statements,no
+NSAA Section 1,2017,33,Parachutist: energy and Newton's third law,P3.4,8,yes,Numbered statements,no
+NSAA Section 1,2017,34,Product fraction with two half-lives,P7.4,6,yes,Calculation,no
+NSAA Section 1,2017,35,Kinetic energy comparison of two cars,P3.7,5,yes,Ratio or scaling,no
+NSAA Section 1,2017,36,Power in a parallel resistor,P1.2,5,yes,Calculation,no
+NSAA Section 1,2018,19,Proton change after alpha and beta decays,P7.2,8,yes,Calculation,no
+NSAA Section 1,2018,20,Series resistors: current after one is removed,P1.2,7,yes,Calculation,no
+NSAA Section 1,2018,21,Ultraviolet frequency from wavelength,P6.5,8,yes,Calculation,no
+NSAA Section 1,2018,22,Average speed from a speed-time graph,P3.1,7,yes,Graph or diagram reading,no
+NSAA Section 1,2018,23,Energy wasted by a lamp,P3.7,6,yes,Calculation,no
+NSAA Section 1,2018,24,Heat flow rate through a metal bar,P4.1,8,yes,Algebraic,no
+NSAA Section 1,2018,25,Car kinetic energy from motor power,P3.7,5,yes,Calculation,no
+NSAA Section 1,2018,26,Mass from momentum and kinetic energy,P3.6,5,yes,Calculation,no
+NSAA Section 1,2018,27,Background count and half-life from a graph,P7.4,8,yes,Graph or diagram reading,no
+NSAA Section 1,2018,28,Mass of a falling rock with air resistance,P3.4,8,yes,Calculation,no
+NSAA Section 1,2018,29,Distance travelled by a particle in a wave,P6.1,6,yes,Calculation,no
+NSAA Section 1,2018,30,Mass of a measuring cylinder from two liquids,P5.4,5,yes,Calculation,no
+NSAA Section 1,2018,31,Drag constant from a distance-time graph,P3.5,5,yes,Graph or diagram reading,no
+NSAA Section 1,2018,32,Wave speed in shallower water,P6.2,6,yes,Calculation,no
+NSAA Section 1,2018,33,Fission products: neutrons and protons,P7.2,8,yes,Paired answers in a table,no
+NSAA Section 1,2018,34,Power dissipated in one resistor,P1.2,7,yes,Calculation,no
+NSAA Section 1,2018,35,Lamp power from a V-I graph,P1.2,6,yes,Graph or diagram reading,no
+NSAA Section 1,2018,36,Seismic waves reaching detectors,P6.1,8,yes,Numbered statements,no
+NSAA Section 1,2019,19,Wave amplitude and wavelength,P6.1,8,yes,Paired answers in a table,no
+NSAA Section 1,2019,20,Work and power when lifting loads,P3.7,8,yes,Paired answers in a table,no
+NSAA Section 1,2019,21,Diode I-V graph with a series resistor,P1.2,7,yes,Graph or diagram reading,no
+NSAA Section 1,2019,22,Electromagnetic wave speed and frequency ratios,P6.5,8,yes,Paired answers in a table,no
+NSAA Section 1,2019,23,Temperature rise from specific heat capacity,P4.4,5,yes,Calculation,no
+NSAA Section 1,2019,24,Hooke's law and Newton's third law,P3.3,8,yes,Numbered statements,no
+NSAA Section 1,2019,25,Trapped air in a submerged cylinder,P5.2,6,yes,Calculation,no
+NSAA Section 1,2019,26,Transformer and power lost in cables,P2.5,6,yes,Calculation,no
+NSAA Section 1,2019,27,Latent heat from a temperature-time graph,P5.3,6,yes,Graph or diagram reading,no
+NSAA Section 1,2019,28,Conduction through a copper bar,P4.1,8,yes,Paired answers in a table,no
+NSAA Section 1,2019,29,Magnetic field from balance readings,P2.3,6,yes,Calculation,no
+NSAA Section 1,2019,30,Alpha and beta decay chain,P7.2,5,yes,Paired answers in a table,no
+NSAA Section 1,2019,31,Resultant force from a kinetic energy change,P3.7,6,yes,Calculation,no
+NSAA Section 1,2019,32,Resistor network and battery voltage,P1.2,7,yes,Calculation,no
+NSAA Section 1,2019,33,"Collision: kinetic energy, momentum and force",P3.6,8,yes,Paired answers in a table,no
+NSAA Section 1,2019,34,Fraction of distance at constant velocity,P3.1,6,yes,Graph or diagram reading,no
+NSAA Section 1,2019,35,Mass of a block with a cylindrical hole,P5.4,8,yes,Calculation,no
+NSAA Section 1,2019,36,Atom ratio after two half-lives,P7.4,5,yes,Ratio or scaling,no
+NSAA Section 1,2020,21,Heat loss from a soldering tip,P4.4,7,yes,Calculation,no
+NSAA Section 1,2020,22,Isotope and ion structure diagrams,P7.1,7,yes,Graph or diagram reading,no
+NSAA Section 1,2020,23,Gas compression: molecular speed and collision rate,P5.2,6,yes,Paired answers in a table,no
+NSAA Section 1,2020,24,Refraction angles and wave speed,P6.2,8,yes,Paired answers in a table,no
+NSAA Section 1,2020,25,Beta emissions in a uranium decay chain,P7.2,6,yes,Calculation,no
+NSAA Section 1,2020,26,Insulation of a cold storage vessel,P4.3,8,yes,Numbered statements,no
+NSAA Section 1,2020,27,Transformer primary and lamp currents,P2.5,6,yes,Paired answers in a table,no
+NSAA Section 1,2020,28,Transmission efficiency and energy wasted,P1.2,6,yes,Paired answers in a table,no
+NSAA Section 1,2020,29,Thermistor circuit current at a new temperature,P1.2,7,yes,Graph or diagram reading,no
+NSAA Section 1,2020,30,Rod on rails: acceleration and direction,P2.3,8,yes,Paired answers in a table,no
+NSAA Section 1,2020,31,Frequency range of an electromagnetic source,P6.5,5,yes,Conceptual single choice,no
+NSAA Section 1,2020,32,Kinetic energy lost in a trolley collision,P3.6,8,yes,Calculation,no
+NSAA Section 1,2020,33,Resultant force from a distance-time graph,P3.4,7,yes,Graph or diagram reading,no
+NSAA Section 1,2020,34,Total mass of packed cubes,P5.4,6,yes,Calculation,no
+NSAA Section 1,2020,35,Ocean wave speed from timing,P6.1,5,yes,Calculation,no
+NSAA Section 1,2020,36,Count rate with background,P7.4,8,yes,Calculation,no
+NSAA Section 1,2020,37,Terminal speed of a falling sphere,P3.5,8,yes,Algebraic,no
+NSAA Section 1,2020,38,Work done against drag,P3.7,5,yes,Calculation,no
+NSAA Section 1,2020,39,Speed of a load released by a spring,P3.7,8,yes,Calculation,no
+NSAA Section 1,2020,40,Rocket acceleration under constant force,P3.4,7,yes,Conceptual single choice,no
+NSAA Section 1,2021,21,Resistor power from charge and time,P1.2,8,yes,Calculation,no
+NSAA Section 1,2021,22,Gas density after a pressure change,P5.2,6,yes,Ratio or scaling,no
+NSAA Section 1,2021,23,Transformer efficiency,P2.5,8,yes,Calculation,no
+NSAA Section 1,2021,24,Acceleration with resistive forces,P3.4,5,yes,Calculation,no
+NSAA Section 1,2021,25,Doppler effect for light,P6.2,8,yes,Paired answers in a table,no
+NSAA Section 1,2021,26,Neutron number of a nuclide,P7.1,7,yes,Algebraic,no
+NSAA Section 1,2021,27,Energy stored in a compressed spring,P3.3,6,yes,Calculation,no
+NSAA Section 1,2021,28,Power when one series lamp fails,P1.2,5,yes,Ratio or scaling,no
+NSAA Section 1,2021,29,Force from a momentum-time graph,P3.6,8,yes,Graph or diagram reading,no
+NSAA Section 1,2021,30,Wavelength from ship and wave speeds,P6.1,8,yes,Calculation,no
+NSAA Section 1,2021,31,Filament lamp V-I graph,P1.2,6,yes,Graph or diagram reading,no
+NSAA Section 1,2021,32,Magnetic force balancing the weight of a wire,P2.3,8,yes,Paired answers in a table,no
+NSAA Section 1,2021,33,Electromagnetic spectrum and frequency checks,P6.5,8,yes,Numbered statements,no
+NSAA Section 1,2021,34,Minimum journey time for a train,P3.1,7,yes,Calculation,no
+NSAA Section 1,2021,35,Specific heat capacity from a graph gradient,P4.4,8,yes,Algebraic,no
+NSAA Section 1,2021,36,Average air resistance on a skydiver,P3.7,5,yes,Calculation,no
+NSAA Section 1,2021,37,Ratio of decay products,P7.4,6,yes,Calculation,no
+NSAA Section 1,2021,38,Final temperature after ice melts,P5.3,6,yes,Calculation,no
+NSAA Section 1,2021,39,Pressure under two liquid layers,P5.5,8,yes,Calculation,no
+NSAA Section 1,2021,40,Crack position from ultrasound timing,P6.4,6,yes,Algebraic,no
+NSAA Section 1,2022,21,Magnetic force on a current-carrying wire,P2.3,8,yes,Calculation,no
+NSAA Section 1,2022,22,Echo from a moving reflector,P6.2,8,yes,Paired answers in a table,no
+NSAA Section 1,2022,23,Conduction rate in a copper bar,P4.1,6,yes,Numbered statements,no
+NSAA Section 1,2022,24,Parallel resistors and charge flow,P1.2,8,yes,Calculation,no
+NSAA Section 1,2022,25,Impulse in a debris impact,P3.6,6,yes,Calculation,no
+NSAA Section 1,2022,26,Work done against resistive forces,P3.7,6,yes,Calculation,no
+NSAA Section 1,2022,27,Crack depth from ultrasound pulse timing,P6.4,6,yes,Graph or diagram reading,no
+NSAA Section 1,2022,28,Energy wasted by an electric motor,P3.7,8,yes,Calculation,no
+NSAA Section 1,2022,29,Resistance from ammeter readings,P1.2,6,yes,Calculation,no
+NSAA Section 1,2022,30,Lamp and resistor I-V graphs in series and parallel,P1.2,6,yes,Graph or diagram reading,no
+NSAA Section 1,2022,31,Average contact force when a ball bounces,P3.6,5,yes,Calculation,no
+NSAA Section 1,2022,32,Displacement on a transverse wave at a given time,P6.1,5,yes,Calculation,no
+NSAA Section 1,2022,33,Identifying isotopes from particle counts,P7.1,8,yes,Conceptual single choice,no
+NSAA Section 1,2022,34,Half-life from a decay graph,P7.4,6,yes,Graph or diagram reading,no
+NSAA Section 1,2022,35,Calorimetry with a hot liquid,P4.4,5,yes,Calculation,no
+NSAA Section 1,2022,36,Induced voltage as a magnet moves,P2.4,6,yes,Graph or diagram reading,no
+NSAA Section 1,2022,37,Height reached by a spring-launched slider,P3.7,6,yes,Ratio or scaling,no
+NSAA Section 1,2022,38,Air density under a piston,P5.2,6,yes,Calculation,no
+NSAA Section 1,2022,39,Distance from P-wave and S-wave arrival times,P6.1,5,yes,Calculation,no
+NSAA Section 1,2022,40,Pressure exerted by different faces of a cuboid,P5.5,5,yes,Calculation,no
+NSAA Section 1,2023,21,Impact speed of an object dropped on the Moon,P3.1,8,yes,Algebraic,no
+NSAA Section 1,2023,22,Stopping a spacecraft with a force,P3.7,6,yes,Calculation,no
+NSAA Section 1,2023,23,Heater energy over several minutes,P1.2,6,yes,Calculation,no
+NSAA Section 1,2023,24,Ammeter reading and power after a switch closes,P1.2,8,yes,Paired answers in a table,no
+NSAA Section 1,2023,25,Average speed over a multi-stage journey,P3.1,6,yes,Calculation,no
+NSAA Section 1,2023,26,Force from a stored-energy graph,P3.3,8,yes,Graph or diagram reading,no
+NSAA Section 1,2023,27,Nuclide after beta decay,P7.2,8,yes,Conceptual single choice,no
+NSAA Section 1,2023,28,Density from pressure and dimensions,P5.5,6,yes,Calculation,no
+NSAA Section 1,2023,29,Rotating a mirror to redirect a ray,P6.3,6,yes,Conceptual single choice,no
+NSAA Section 1,2023,30,When two decaying samples have equal atom numbers,P7.4,6,yes,Calculation,no
+NSAA Section 1,2023,31,Separation of two falling stones,P3.1,8,yes,Graph or diagram reading,no
+NSAA Section 1,2023,32,Temperature profile through two layers,P4.1,5,yes,Graph or diagram reading,no
+NSAA Section 1,2023,33,Equilibrium temperature of ice and water,P5.3,7,yes,Calculation,no
+NSAA Section 1,2023,34,Power station output through transformers,P2.5,5,yes,Ratio or scaling,no
+NSAA Section 1,2023,35,Glass thickness from extra oscillations,P6.2,6,yes,Calculation,no
+NSAA Section 1,2023,36,Particle speed in a transverse wave,P6.1,5,yes,Calculation,no
+NSAA Section 1,2023,37,Copper ring moving in a magnetic field,P2.4,8,yes,Conceptual single choice,no
+NSAA Section 1,2023,38,Series circuit current from power,P1.2,6,yes,Calculation,no
+NSAA Section 1,2023,39,Initial acceleration of a floating block,P5.5,6,yes,Calculation,no
+NSAA Section 1,2023,40,Gas volume in a syringe at half depth,P5.2,8,yes,Calculation,no
